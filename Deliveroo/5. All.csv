@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Design Authentication Manager,100.0,0.005885515024286555,https://leetcode.com/problems/design-authentication-manager,"Hash Table, Linked List, Design, Doubly-Linked List"
-EASY,Find Words Containing Character,92.1,0.009024931898108247,https://leetcode.com/problems/find-words-containing-character,"Array, String"
-EASY,Logger Rate Limiter,73.1,0.007691836422116709,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"
+EASY,Find Words Containing Character,100.0,0.009027361570226657,https://leetcode.com/problems/find-words-containing-character,"Array, String"
+MEDIUM,Design Authentication Manager,98.8,0.005896030656983166,https://leetcode.com/problems/design-authentication-manager,"Hash Table, Linked List, Design, Doubly-Linked List"
+EASY,Logger Rate Limiter,45.8,0.007695263874147578,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"

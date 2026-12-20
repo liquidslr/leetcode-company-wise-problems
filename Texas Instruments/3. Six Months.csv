@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+MEDIUM,Rotate Function,100.0,0.005400100180026484,https://leetcode.com/problems/rotate-function,"Array, Math, Dynamic Programming"

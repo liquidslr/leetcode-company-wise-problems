@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Additive Number,100.0,0.0034698982070157456,https://leetcode.com/problems/additive-number,"String, Backtracking"
-EASY,Valid Parentheses,83.9,0.00453411526938375,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-MEDIUM,Spiral Matrix,83.9,0.005814591385998864,https://leetcode.com/problems/spiral-matrix,"Array, Matrix, Simulation"
+MEDIUM,Letter Combinations of a Phone Number,100.0,0.006728325962479979,https://leetcode.com/problems/letter-combinations-of-a-phone-number,"Hash Table, String, Backtracking"
+MEDIUM,Additive Number,97.1,0.0035052949274594937,https://leetcode.com/problems/additive-number,"String, Backtracking"
+MEDIUM,Spiral Matrix,73.7,0.005847090352832682,https://leetcode.com/problems/spiral-matrix,"Array, Matrix, Simulation"

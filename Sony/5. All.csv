@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Subtree Removal Game with Fibonacci Tree,100.0,0.005526462395543176,https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree,"Math, Dynamic Programming, Tree, Binary Tree, Game Theory, Sprague–Grundy Theorem"
-EASY,Two Sum,78.6,0.0058036223610589445,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-MEDIUM,Random Pick with Weight,69.8,0.0049317337410403105,https://leetcode.com/problems/random-pick-with-weight,"Array, Math, Binary Search, Prefix Sum, Randomized"
-EASY,Number of Good Pairs,69.8,0.008995549001894964,https://leetcode.com/problems/number-of-good-pairs,"Array, Hash Table, Math, Counting"
-EASY,Valid Parentheses,69.8,0.004534114955543968,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+HARD,Subtree Removal Game with Fibonacci Tree,100.0,0.005527610716238382,https://leetcode.com/problems/subtree-removal-game-with-fibonacci-tree,"Math, Dynamic Programming, Tree, Binary Tree, Game Theory, Sprague–Grundy Theorem"
+EASY,Valid Parentheses,58.9,0.004556237701875424,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+EASY,Two Sum,55.6,0.005825073115936583,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+EASY,Number of Good Pairs,37.1,0.008994027460401163,https://leetcode.com/problems/number-of-good-pairs,"Array, Hash Table, Math, Counting"
+MEDIUM,Random Pick with Weight,34.3,0.00493972203442805,https://leetcode.com/problems/random-pick-with-weight,"Array, Math, Binary Search, Prefix Sum, Randomized"

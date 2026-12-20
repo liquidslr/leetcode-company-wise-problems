@@ -1,3 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Maximum Star Sum of a Graph,100.0,0.004295092216317599,https://leetcode.com/problems/maximum-star-sum-of-a-graph,"Array, Greedy, Graph Theory, Sorting, Heap (Priority Queue)"
-HARD,Minimize Malware Spread,90.4,0.004354806557800992,https://leetcode.com/problems/minimize-malware-spread,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory"
+HARD,Minimize Malware Spread,100.0,0.004362515543561658,https://leetcode.com/problems/minimize-malware-spread,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory"
+EASY,Sort Array by Increasing Frequency,99.3,0.008112340923705332,https://leetcode.com/problems/sort-array-by-increasing-frequency,"Array, Hash Table, Sorting"

@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Best Time to Buy and Sell Stock II,100.0,0.007176543330576482,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,"Array, Dynamic Programming, Greedy"
-MEDIUM,Design Hit Counter,89.3,0.006977393130626644,https://leetcode.com/problems/design-hit-counter,"Array, Binary Search, Design, Queue, Data Stream"
-MEDIUM,Car Pooling,89.3,0.005657425241857692,https://leetcode.com/problems/car-pooling,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum"
-EASY,Max Consecutive Ones,89.3,0.006632998490120299,https://leetcode.com/problems/max-consecutive-ones,Array
+MEDIUM,Best Time to Buy and Sell Stock II,100.0,0.007190723436422443,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,"Array, Dynamic Programming, Greedy"
+EASY,Max Consecutive Ones,72.3,0.006656614330054044,https://leetcode.com/problems/max-consecutive-ones,Array
+MEDIUM,Car Pooling,60.6,0.005665927930615638,https://leetcode.com/problems/car-pooling,"Array, Sorting, Heap (Priority Queue), Simulation, Prefix Sum"
+MEDIUM,Design Hit Counter,54.8,0.006983131969810005,https://leetcode.com/problems/design-hit-counter,"Array, Binary Search, Design, Queue, Data Stream"

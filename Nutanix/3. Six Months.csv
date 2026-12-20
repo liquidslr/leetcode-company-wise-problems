@@ -1,6 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,LRU Cache,100.0,0.004825718862808002,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Asteroid Collision,100.0,0.004932931077260659,https://leetcode.com/problems/asteroid-collision,"Array, Stack, Simulation"
-MEDIUM,Minimum Operations to Halve Array Sum,100.0,0.005058312708957492,https://leetcode.com/problems/minimum-operations-to-halve-array-sum,"Array, Greedy, Heap (Priority Queue)"
-HARD,Maximum Path Quality of a Graph,100.0,0.006323638197713517,https://leetcode.com/problems/maximum-path-quality-of-a-graph,"Array, Backtracking, Graph Theory"
-HARD,Sliding Window Maximum,100.0,0.004936745979434415,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
+MEDIUM,LRU Cache,100.0,0.0048544516227993165,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Remove All Adjacent Duplicates in String II,91.9,0.006222580149286421,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,"String, Stack"
+MEDIUM,Minimum Operations to Halve Array Sum,87.2,0.005072073836303417,https://leetcode.com/problems/minimum-operations-to-halve-array-sum,"Array, Greedy, Heap (Priority Queue)"
+HARD,Text Justification,87.0,0.005280636129071961,https://leetcode.com/problems/text-justification,"Array, String, Simulation"
+MEDIUM,Asteroid Collision,84.6,0.004965880539952504,https://leetcode.com/problems/asteroid-collision,"Array, Stack, Simulation"
+HARD,Sliding Window Maximum,68.8,0.004952446210418532,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
+HARD,Maximum Path Quality of a Graph,68.4,0.006355819344655804,https://leetcode.com/problems/maximum-path-quality-of-a-graph,"Array, Backtracking, Graph Theory"

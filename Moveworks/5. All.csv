@@ -1,7 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Shortest Uncommon Substring in an Array,100.0,0.005116679539612799,https://leetcode.com/problems/shortest-uncommon-substring-in-an-array,"Array, Hash Table, String, Trie"
-HARD,Word Break II,88.0,0.005638990982253106,https://leetcode.com/problems/word-break-ii,"Array, Hash Table, String, Dynamic Programming, Backtracking, Trie, Memoization"
-MEDIUM,Synonymous Sentences,69.2,0.0057587396289736185,https://leetcode.com/problems/synonymous-sentences,"Array, Hash Table, String, Backtracking, Sort, Union-Find"
-HARD,Text Justification,65.2,0.00524533758074244,https://leetcode.com/problems/text-justification,"Array, String, Simulation"
-HARD,Minimum Replacements to Sort the Array,59.9,0.005300493603304121,https://leetcode.com/problems/minimum-replacements-to-sort-the-array,"Array, Math, Greedy"
-MEDIUM,Merge Intervals,52.6,0.005302569119984081,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+MEDIUM,Shortest Uncommon Substring in an Array,100.0,0.005142654506090657,https://leetcode.com/problems/shortest-uncommon-substring-in-an-array,"Array, Hash Table, String, Trie"
+HARD,Word Break II,84.1,0.005665083872823114,https://leetcode.com/problems/word-break-ii,"Array, Hash Table, String, Dynamic Programming, Backtracking, Trie, Memoization"
+MEDIUM,Synonymous Sentences,59.2,0.005773392272550724,https://leetcode.com/problems/synonymous-sentences,"Array, Hash Table, String, Backtracking, Sort, Union-Find"
+HARD,Minimum Replacements to Sort the Array,52.0,0.005301322652757079,https://leetcode.com/problems/minimum-replacements-to-sort-the-array,"Array, Math, Greedy"
+MEDIUM,Word Break,49.0,0.005020919807761501,https://leetcode.com/problems/word-break,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search"
+MEDIUM,Merge Intervals,38.0,0.005328390285077016,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"

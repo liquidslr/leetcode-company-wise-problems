@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Merge Sorted Array,100.0,0.005590676654492536,https://leetcode.com/problems/merge-sorted-array,"Array, Two Pointers, Sorting"
-EASY,Check if All the Integers in a Range Are Covered,84.3,0.005151379155590845,https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered,"Array, Hash Table, Prefix Sum"
-MEDIUM,LRU Cache,82.2,0.004825721819748393,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-EASY,Merge Two Sorted Lists,64.0,0.006901786264394714,https://leetcode.com/problems/merge-two-sorted-lists,"Linked List, Recursion"
-MEDIUM,Merge Intervals,56.6,0.005302562448151903,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,Merge Sorted Array,100.0,0.005613546278138437,https://leetcode.com/problems/merge-sorted-array,"Array, Two Pointers, Sorting"
+EASY,Check if All the Integers in a Range Are Covered,86.2,0.005171203937183535,https://leetcode.com/problems/check-if-all-the-integers-in-a-range-are-covered,"Array, Hash Table, Prefix Sum"
+MEDIUM,LRU Cache,71.0,0.004854452014475077,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Merge Intervals,53.9,0.00532839745324809,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,Merge Two Sorted Lists,50.8,0.006919003958741864,https://leetcode.com/problems/merge-two-sorted-lists,"Linked List, Recursion"

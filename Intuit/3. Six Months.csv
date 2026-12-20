@@ -1,8 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Dungeon Game,100.0,0.004253097027961885,https://leetcode.com/problems/dungeon-game,"Array, Dynamic Programming, Matrix"
-EASY,Valid Parentheses,76.8,0.0045341167600536315,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Climbing Stairs,76.8,0.005440648856407187,https://leetcode.com/problems/climbing-stairs,"Math, Dynamic Programming, Memoization"
-HARD,Find Median from Data Stream,76.8,0.005512000175520445,https://leetcode.com/problems/find-median-from-data-stream,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream"
-HARD,Basic Calculator III,62.2,0.0053578528493796376,https://leetcode.com/problems/basic-calculator-iii,"Math, String, Stack, Recursion"
-HARD,Alien Dictionary,62.2,0.0037362063773547028,https://leetcode.com/problems/alien-dictionary,"Array, String, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
-HARD,Department Top Three Salaries,62.2,0.0062188209449479444,https://leetcode.com/problems/department-top-three-salaries,Database
+HARD,Dungeon Game,100.0,0.004290631081950897,https://leetcode.com/problems/dungeon-game,"Array, Dynamic Programming, Matrix"
+EASY,Climbing Stairs,85.0,0.005453439528106682,https://leetcode.com/problems/climbing-stairs,"Math, Dynamic Programming, Memoization"
+HARD,Find Median from Data Stream,80.3,0.00553027567258939,https://leetcode.com/problems/find-median-from-data-stream,"Two Pointers, Design, Sorting, Heap (Priority Queue), Data Stream"
+HARD,Alien Dictionary,69.8,0.003741722001114325,https://leetcode.com/problems/alien-dictionary,"Array, String, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"

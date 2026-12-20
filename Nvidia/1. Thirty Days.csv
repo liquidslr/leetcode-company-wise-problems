@@ -1,3 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Read N Characters Given read4 II - Call Multiple Times,100.0,0.004340062264675189,https://leetcode.com/problems/read-n-characters-given-read4-ii-call-multiple-times,"Array, Simulation, Interactive"
-MEDIUM,Decode String,100.0,0.006337492910642644,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+MEDIUM,Number of Islands,100.0,0.006555236145766831,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"

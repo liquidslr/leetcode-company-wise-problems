@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Shortest Subarray with Sum at Least K,100.0,0.003327401254183281,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k,"Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue"
-MEDIUM,Maximum Subsequence Score,74.6,0.0055101879013716,https://leetcode.com/problems/maximum-subsequence-score,"Array, Greedy, Sorting, Heap (Priority Queue)"
-MEDIUM,Count Square Submatrices with All Ones,74.6,0.008088832207780599,https://leetcode.com/problems/count-square-submatrices-with-all-ones,"Array, Dynamic Programming, Matrix"
+HARD,Shortest Subarray with Sum at Least K,100.0,0.003350400830481183,https://leetcode.com/problems/shortest-subarray-with-sum-at-least-k,"Array, Binary Search, Queue, Sliding Window, Heap (Priority Queue), Prefix Sum, Monotonic Queue"
+MEDIUM,Maximum Subsequence Score,73.8,0.00552295926655101,https://leetcode.com/problems/maximum-subsequence-score,"Array, Greedy, Sorting, Heap (Priority Queue)"
+MEDIUM,Count Square Submatrices with All Ones,60.3,0.008091471991506803,https://leetcode.com/problems/count-square-submatrices-with-all-ones,"Array, Dynamic Programming, Matrix"

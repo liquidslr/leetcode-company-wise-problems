@@ -1,6 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Minimum Space Wasted From Packaging,100.0,0.0033991092960622437,https://leetcode.com/problems/minimum-space-wasted-from-packaging,"Array, Binary Search, Sorting, Prefix Sum"
-HARD,LFU Cache,95.6,0.00505129874503289,https://leetcode.com/problems/lfu-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-HARD,Special Binary String,83.4,0.007941684879036865,https://leetcode.com/problems/special-binary-string,"String, Divide and Conquer, Sorting"
-HARD,Trapping Rain Water,83.4,0.006842250693302014,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"
-MEDIUM,Unique Paths II,73.7,0.004523934512604255,https://leetcode.com/problems/unique-paths-ii,"Array, Dynamic Programming, Matrix"
+HARD,LFU Cache,100.0,0.005084599916037918,https://leetcode.com/problems/lfu-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Design Tic-Tac-Toe,82.3,0.005876787559132184,https://leetcode.com/problems/design-tic-tac-toe,"Array, Hash Table, Design, Matrix, Simulation"
+HARD,Max Chunks To Make Sorted II,81.4,0.005529913873109139,https://leetcode.com/problems/max-chunks-to-make-sorted-ii,"Array, Stack, Greedy, Sorting, Monotonic Stack"
+HARD,Minimum Space Wasted From Packaging,80.6,0.0034171169600836675,https://leetcode.com/problems/minimum-space-wasted-from-packaging,"Array, Binary Search, Sorting, Prefix Sum"
+MEDIUM,Unique Paths II,77.8,0.004544298431538788,https://leetcode.com/problems/unique-paths-ii,"Array, Dynamic Programming, Matrix"
+HARD,Trapping Rain Water,60.1,0.0068650398152793725,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"
+HARD,Special Binary String,53.9,0.00793695606348059,https://leetcode.com/problems/special-binary-string,"String, Divide and Conquer, Sorting"

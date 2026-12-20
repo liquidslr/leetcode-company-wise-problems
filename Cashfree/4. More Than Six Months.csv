@@ -1,4 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Find K Closest Elements,100.0,0.00501997368886366,https://leetcode.com/problems/find-k-closest-elements,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)"
-HARD,Minimum Edge Reversals So Every Node Is Reachable,100.0,0.0060150472090198005,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory"
-EASY,Roman to Integer,100.0,0.006731048701156742,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
+MEDIUM,House Robber IV,100.0,0.006445979482339781,https://leetcode.com/problems/house-robber-iv,"Array, Binary Search, Dynamic Programming, Greedy"
+HARD,Minimum Edge Reversals So Every Node Is Reachable,94.7,0.006045877247365158,https://leetcode.com/problems/minimum-edge-reversals-so-every-node-is-reachable,"Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory"
+MEDIUM,Find K Closest Elements,84.9,0.005033631931955707,https://leetcode.com/problems/find-k-closest-elements,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)"
+EASY,Roman to Integer,43.6,0.006745080155999742,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"

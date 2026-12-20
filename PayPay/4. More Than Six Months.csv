@@ -1,5 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Block Placement Queries,100.0,0.004097055873502862,https://leetcode.com/problems/block-placement-queries,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Ordered Set"
-MEDIUM,Zigzag Conversion,88.4,0.005537299999726853,https://leetcode.com/problems/zigzag-conversion,String
-MEDIUM,Min Cost to Connect All Points,88.4,0.007194192650030034,https://leetcode.com/problems/min-cost-to-connect-all-points,"Array, Union-Find, Graph Theory, Minimum Spanning Tree, Prim's Algorithm, Kruskal's Algorithm, Borůvka's Algorithm"
-MEDIUM,Successful Pairs of Spells and Potions,88.4,0.004993783747770523,https://leetcode.com/problems/successful-pairs-of-spells-and-potions,"Array, Two Pointers, Binary Search, Sorting"
+HARD,Block Placement Queries,100.0,0.004093029995652804,https://leetcode.com/problems/block-placement-queries,"Array, Binary Search, Binary Indexed Tree, Segment Tree, Ordered Set"
+MEDIUM,Min Cost to Connect All Points,95.0,0.007218029498022416,https://leetcode.com/problems/min-cost-to-connect-all-points,"Array, Union-Find, Graph Theory, Minimum Spanning Tree, Prim's Algorithm, Kruskal's Algorithm, Borůvka's Algorithm"
+MEDIUM,Successful Pairs of Spells and Potions,94.0,0.005005401107770828,https://leetcode.com/problems/successful-pairs-of-spells-and-potions,"Array, Two Pointers, Binary Search, Sorting"
+MEDIUM,Zigzag Conversion,71.5,0.005569004743000171,https://leetcode.com/problems/zigzag-conversion,String
+EASY,Best Time to Buy and Sell Stock,52.8,0.005768688765591215,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,"Array, Dynamic Programming"

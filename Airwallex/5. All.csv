@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,LRU Cache,100.0,0.004825710221385543,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Lowest Common Ancestor of a Binary Tree,100.0,0.007028779755564841,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor"
-MEDIUM,Rotate List,100.0,0.004347111393577039,https://leetcode.com/problems/rotate-list,"Linked List, Two Pointers"
+MEDIUM,LRU Cache,100.0,0.004854432371437841,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Rotate List,98.9,0.0043704900729592076,https://leetcode.com/problems/rotate-list,"Linked List, Two Pointers"
+MEDIUM,Lowest Common Ancestor of a Binary Tree,88.1,0.007050016562261629,https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree,"Tree, Depth-First Search, Binary Tree, Binary Lifting, Lowest Common Ancestor"

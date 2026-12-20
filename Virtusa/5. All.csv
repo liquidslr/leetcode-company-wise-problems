@@ -1,7 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Apply Operations to Make String Empty,100.0,0.005766597301470095,https://leetcode.com/problems/apply-operations-to-make-string-empty,"Array, Hash Table, Sorting, Counting"
-EASY,Two Sum,83.6,0.005803622308911278,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-EASY,Roman to Integer,76.8,0.006731045075296292,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
-EASY,Longest Common Prefix,76.8,0.004853662441250515,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
-MEDIUM,Longest Substring Without Repeating Characters,67.3,0.004001913168512742,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Rotate Array,67.3,0.004571846753016061,https://leetcode.com/problems/rotate-array,"Array, Math, Two Pointers"
+MEDIUM,Apply Operations to Make String Empty,100.0,0.005786492591854362,https://leetcode.com/problems/apply-operations-to-make-string-empty,"Array, Hash Table, Sorting, Counting"
+MEDIUM,Longest Substring Without Repeating Characters,56.4,0.004026926058697699,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+EASY,Two Sum,53.9,0.005825071921092559,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+EASY,Longest Common Prefix,49.5,0.004876166326001807,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
+MEDIUM,Rotate Array,48.5,0.004592972457481628,https://leetcode.com/problems/rotate-array,"Array, Math, Two Pointers"
+EASY,Roman to Integer,26.8,0.006745094517346889,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"

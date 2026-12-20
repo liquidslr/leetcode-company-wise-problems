@@ -1,12 +1,12 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Lexicographically Smallest Generated String,100.0,0.005347139104659849,https://leetcode.com/problems/lexicographically-smallest-generated-string,"String, Greedy, String Matching"
-MEDIUM,Number of Islands,55.7,0.0065314533239114415,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-MEDIUM,Second Highest Salary,55.7,0.004876276183843549,https://leetcode.com/problems/second-highest-salary,Database
-EASY,Longest Common Prefix,55.7,0.004853664951832472,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
-EASY,Next Greater Element I,55.7,0.0076971480894582585,https://leetcode.com/problems/next-greater-element-i,"Array, Hash Table, Stack, Monotonic Stack"
-MEDIUM,Reverse Words in a String,55.7,0.005813312580579345,https://leetcode.com/problems/reverse-words-in-a-string,"Two Pointers, String"
-MEDIUM,Minimum Number of Days to Make m Bouquets,55.7,0.005732335666797102,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,"Array, Binary Search"
-MEDIUM,Merge Intervals,55.7,0.005302580516468156,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-MEDIUM,Partition Labels,55.7,0.008209566234718683,https://leetcode.com/problems/partition-labels,"Hash Table, Two Pointers, String, Greedy"
-EASY,Valid Parentheses,55.7,0.004534111526114259,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Two Sum,55.7,0.005803619569850807,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+HARD,Lexicographically Smallest Generated String,100.0,0.005351653283326121,https://leetcode.com/problems/lexicographically-smallest-generated-string,"String, Greedy, String Matching"
+MEDIUM,Partition Labels,70.2,0.008214058773766549,https://leetcode.com/problems/partition-labels,"Hash Table, Two Pointers, String, Greedy"
+EASY,Two Sum,59.8,0.005825064946577759,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Merge Intervals,58.8,0.005328378934527218,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+MEDIUM,Minimum Number of Days to Make m Bouquets,57.1,0.0057486366730149655,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,"Array, Binary Search"
+MEDIUM,Number of Islands,48.2,0.0065552236289632086,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
+MEDIUM,Reverse Words in a String,42.0,0.0058430961323832605,https://leetcode.com/problems/reverse-words-in-a-string,"Two Pointers, String"
+EASY,Longest Common Prefix,40.5,0.004876156813860465,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
+MEDIUM,Second Highest Salary,33.8,0.004914844626556568,https://leetcode.com/problems/second-highest-salary,Database
+EASY,Next Greater Element I,29.7,0.007712942117531236,https://leetcode.com/problems/next-greater-element-i,"Array, Hash Table, Stack, Monotonic Stack"
+EASY,Valid Parentheses,5.0,0.00455622621278436,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"

@@ -1,8 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Number of Divisible Substrings,100.0,0.007477494732809806,https://leetcode.com/problems/number-of-divisible-substrings,"Hash Table, String, Counting, Prefix Sum"
-EASY,Add Strings,87.0,0.005226780590060729,https://leetcode.com/problems/add-strings,"Math, String, Simulation"
-EASY,Valid Palindrome,76.7,0.0054529260973630945,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
-MEDIUM,Last Person to Fit in the Bus,76.7,0.007028460550140313,https://leetcode.com/problems/last-person-to-fit-in-the-bus,Database
-HARD,Sliding Window Maximum,76.7,0.004936745046250439,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
-MEDIUM,Time Needed to Rearrange a Binary String,76.7,0.005377298026648675,https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string,"String, Dynamic Programming, Simulation"
-MEDIUM,Least Number of Unique Integers after K Removals,76.7,0.006399879904011515,https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals,"Array, Hash Table, Greedy, Sorting, Counting"
+MEDIUM,Least Number of Unique Integers after K Removals,100.0,0.006404959493088063,https://leetcode.com/problems/least-number-of-unique-integers-after-k-removals,"Array, Hash Table, Greedy, Sorting, Counting"
+MEDIUM,Time Needed to Rearrange a Binary String,97.9,0.005388263781670351,https://leetcode.com/problems/time-needed-to-rearrange-a-binary-string,"String, Dynamic Programming, Simulation"
+EASY,Add Strings,84.5,0.005232038115394025,https://leetcode.com/problems/add-strings,"Math, String, Simulation"
+MEDIUM,Number of Divisible Substrings,60.3,0.007462799020531173,https://leetcode.com/problems/number-of-divisible-substrings,"Hash Table, String, Counting, Prefix Sum"

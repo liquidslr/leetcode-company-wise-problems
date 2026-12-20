@@ -1,1 +1,3 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+EASY,Count Binary Substrings,100.0,0.007072639242523537,https://leetcode.com/problems/count-binary-substrings,"Two Pointers, String"
+HARD,Design a Text Editor,100.0,0.005268809395360419,https://leetcode.com/problems/design-a-text-editor,"Linked List, String, Stack, Design, Simulation, Doubly-Linked List"

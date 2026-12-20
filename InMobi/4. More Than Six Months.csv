@@ -1,4 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Strange Printer,100.0,0.006104271793979468,https://leetcode.com/problems/strange-printer,"String, Dynamic Programming"
-HARD,Zuma Game,94.5,0.002893431467354321,https://leetcode.com/problems/zuma-game,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization"
-HARD,Frog Position After T Seconds,87.5,0.0038885635405337578,https://leetcode.com/problems/frog-position-after-t-seconds,"Tree, Depth-First Search, Breadth-First Search, Graph Theory"
+HARD,Strange Printer,100.0,0.006108423776324301,https://leetcode.com/problems/strange-printer,"String, Dynamic Programming"
+HARD,Zuma Game,94.1,0.0028851518706817887,https://leetcode.com/problems/zuma-game,"String, Dynamic Programming, Stack, Breadth-First Search, Memoization"
+HARD,Cherry Pickup,87.4,0.004097207336620074,https://leetcode.com/problems/cherry-pickup,"Array, Dynamic Programming, Matrix"
+HARD,Frog Position After T Seconds,73.6,0.00389474641726,https://leetcode.com/problems/frog-position-after-t-seconds,"Tree, Depth-First Search, Breadth-First Search, Graph Theory"

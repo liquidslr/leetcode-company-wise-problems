@@ -1,3 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Sliding Window Maximum,100.0,0.0049367391489181355,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
-MEDIUM,Word Search,100.0,0.004831295488670611,https://leetcode.com/problems/word-search,"Array, String, Backtracking, Depth-First Search, Matrix"
+MEDIUM,Word Search,100.0,0.004854953901585381,https://leetcode.com/problems/word-search,"Array, String, Backtracking, Depth-First Search, Matrix"

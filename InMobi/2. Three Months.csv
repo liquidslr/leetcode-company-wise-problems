@@ -1,6 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Trionic Array II,100.0,0.004714681951659041,https://leetcode.com/problems/trionic-array-ii,"Array, Dynamic Programming"
-HARD,Cherry Pickup,94.4,0.004074181020637922,https://leetcode.com/problems/cherry-pickup,"Array, Dynamic Programming, Matrix"
-MEDIUM,Count Number of Nice Subarrays,94.4,0.007582893273212039,https://leetcode.com/problems/count-number-of-nice-subarrays,"Array, Hash Table, Math, Sliding Window, Prefix Sum"
-HARD,Critical Connections in a Network,81.9,0.006073522377389313,https://leetcode.com/problems/critical-connections-in-a-network,"Depth-First Search, Graph Theory, Biconnected Component, Bridge (Graph)"
-HARD,Lexicographically Maximum MEX Array,66.5,0.005377436353247412,https://leetcode.com/problems/lexicographically-maximum-mex-array,"Array, Hash Table, Greedy, Queue"
+HARD,Trionic Array II,100.0,0.004719793398049842,https://leetcode.com/problems/trionic-array-ii,"Array, Dynamic Programming"
+MEDIUM,Count Number of Nice Subarrays,89.9,0.007594264271896022,https://leetcode.com/problems/count-number-of-nice-subarrays,"Array, Hash Table, Math, Sliding Window, Prefix Sum"
+HARD,Minimize the Total Price of the Trips,57.6,0.0048575121366874726,https://leetcode.com/problems/minimize-the-total-price-of-the-trips,"Array, Dynamic Programming, Tree, Depth-First Search, Graph Theory"

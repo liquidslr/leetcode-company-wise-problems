@@ -1,6 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Sum of Even Numbers After Queries,100.0,0.006914587908317321,https://leetcode.com/problems/sum-of-even-numbers-after-queries,"Array, Simulation"
-EASY,Binary Tree Tilt,97.4,0.006665467567081446,https://leetcode.com/problems/binary-tree-tilt,"Tree, Depth-First Search, Binary Tree, DP on Trees"
-HARD,Minimum Cost to Split an Array,97.4,0.004536763601781871,https://leetcode.com/problems/minimum-cost-to-split-an-array,"Array, Hash Table, Dynamic Programming, Counting"
-MEDIUM,Find Players With Zero or One Losses,97.4,0.007238460271264621,https://leetcode.com/problems/find-players-with-zero-or-one-losses,"Array, Hash Table, Sorting, Counting"
-MEDIUM,Minimum Moves to Equal Array Elements,97.4,0.0059267739242231,https://leetcode.com/problems/minimum-moves-to-equal-array-elements,"Array, Math"
+MEDIUM,Sum of Even Numbers After Queries,100.0,0.006924000153216917,https://leetcode.com/problems/sum-of-even-numbers-after-queries,"Array, Simulation"
+EASY,Binary Tree Tilt,98.4,0.006693530921540709,https://leetcode.com/problems/binary-tree-tilt,"Tree, Depth-First Search, Binary Tree, DP on Trees"
+HARD,Minimum Cost to Split an Array,98.4,0.004576853260069666,https://leetcode.com/problems/minimum-cost-to-split-an-array,"Array, Hash Table, Dynamic Programming, Counting"
+MEDIUM,Find Players With Zero or One Losses,98.4,0.0072349650258419565,https://leetcode.com/problems/find-players-with-zero-or-one-losses,"Array, Hash Table, Sorting, Counting"
+MEDIUM,Minimum Moves to Equal Array Elements,98.4,0.00638507939588948,https://leetcode.com/problems/minimum-moves-to-equal-array-elements,"Array, Math"
+HARD,Merge k Sorted Lists,56.6,0.006110527138353266,https://leetcode.com/problems/merge-k-sorted-lists,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort"
+MEDIUM,Minimum Knight Moves,51.2,0.004218791014318495,https://leetcode.com/problems/minimum-knight-moves,"Breadth-First Search, Heuristic Search, Bidirectional Search, A* Search"

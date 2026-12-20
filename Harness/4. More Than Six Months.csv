@@ -1,4 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,3Sum Closest,100.0,0.0047673712766763045,https://leetcode.com/problems/3sum-closest,"Array, Two Pointers, Sorting"
-HARD,Minimum Window Substring,89.1,0.00486969605056499,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"
-HARD,Count Good Subarrays,89.1,0.002619244099686417,https://leetcode.com/problems/count-good-subarrays,"Array, Stack, Bit Manipulation, Monotonic Stack"
+HARD,Count Good Subarrays,100.0,0.0026789193401740487,https://leetcode.com/problems/count-good-subarrays,"Array, Stack, Bit Manipulation, Monotonic Stack"
+MEDIUM,Longest Substring with At Least K Repeating Characters,95.6,0.004706120812030422,https://leetcode.com/problems/longest-substring-with-at-least-k-repeating-characters,"Hash Table, String, Divide and Conquer, Sliding Window"
+MEDIUM,3Sum Closest,86.5,0.004799196415257947,https://leetcode.com/problems/3sum-closest,"Array, Two Pointers, Sorting"
+HARD,Minimum Window Substring,82.6,0.004896688740133783,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"

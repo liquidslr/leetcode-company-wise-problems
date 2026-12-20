@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+MEDIUM,Group Anagrams,100.0,0.007363390673872664,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"

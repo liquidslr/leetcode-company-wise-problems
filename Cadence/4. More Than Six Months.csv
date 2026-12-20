@@ -1,3 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Valid Palindrome,100.0,0.005452911531004571,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
-HARD,Reverse Nodes in k-Group,100.0,0.006751115079326143,https://leetcode.com/problems/reverse-nodes-in-k-group,"Linked List, Recursion"
+HARD,Reverse Nodes in k-Group,100.0,0.0067832430163186856,https://leetcode.com/problems/reverse-nodes-in-k-group,"Linked List, Recursion"
+MEDIUM,String to Integer (atoi),97.1,0.0022139832234258313,https://leetcode.com/problems/string-to-integer-atoi,String
+EASY,Valid Palindrome,93.3,0.005484506253900454,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"

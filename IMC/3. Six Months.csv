@@ -1,3 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,LFU Cache,100.0,0.00505129874503289,https://leetcode.com/problems/lfu-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Unique Paths II,80.0,0.004523934512604255,https://leetcode.com/problems/unique-paths-ii,"Array, Dynamic Programming, Matrix"
+HARD,LFU Cache,100.0,0.005084599916037918,https://leetcode.com/problems/lfu-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Design Tic-Tac-Toe,83.4,0.005876787559132184,https://leetcode.com/problems/design-tic-tac-toe,"Array, Hash Table, Design, Matrix, Simulation"
+HARD,Max Chunks To Make Sorted II,82.6,0.005529913873109139,https://leetcode.com/problems/max-chunks-to-make-sorted-ii,"Array, Stack, Greedy, Sorting, Monotonic Stack"
+MEDIUM,Unique Paths II,79.2,0.004544298431538788,https://leetcode.com/problems/unique-paths-ii,"Array, Dynamic Programming, Matrix"

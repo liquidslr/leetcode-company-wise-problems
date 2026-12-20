@@ -1,5 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Longest Substring Without Repeating Characters,100.0,0.004001908063527696,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Group Anagrams,87.3,0.007344432654730497,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
-HARD,Merge k Sorted Lists,77.2,0.006078427477391033,https://leetcode.com/problems/merge-k-sorted-lists,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort"
-MEDIUM,Nth Highest Salary,77.2,0.004049925624658721,https://leetcode.com/problems/nth-highest-salary,Database
+MEDIUM,Longest Substring Without Repeating Characters,100.0,0.0040269182563147125,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+MEDIUM,Merge Intervals,95.5,0.005328378392556885,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,Find the Index of the First Occurrence in a String,65.3,0.004769467972300265,https://leetcode.com/problems/find-the-index-of-the-first-occurrence-in-a-string,"Two Pointers, String, String Matching, Z Algorithm, Knuth–Morris–Pratt Algorithm, Boyer–Moore String-Search Algorithm"

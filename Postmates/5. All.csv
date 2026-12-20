@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Most Beautiful Item for Each Query,100.0,0.0061988141560126,https://leetcode.com/problems/most-beautiful-item-for-each-query,"Array, Binary Search, Sorting"
-EASY,Find the K-Beauty of a Number,100.0,0.006400145763435997,https://leetcode.com/problems/find-the-k-beauty-of-a-number,"Math, String, Sliding Window"
-MEDIUM,Determine if Two Strings Are Close,100.0,0.005446422909668677,https://leetcode.com/problems/determine-if-two-strings-are-close,"Hash Table, String, Sorting, Counting"
+MEDIUM,Most Beautiful Item for Each Query,100.0,0.006198839565297477,https://leetcode.com/problems/most-beautiful-item-for-each-query,"Array, Binary Search, Sorting"
+EASY,Find the K-Beauty of a Number,100.0,0.006415551361420377,https://leetcode.com/problems/find-the-k-beauty-of-a-number,"Math, String, Sliding Window"
+MEDIUM,Determine if Two Strings Are Close,100.0,0.005450094715124695,https://leetcode.com/problems/determine-if-two-strings-are-close,"Hash Table, String, Sorting, Counting"

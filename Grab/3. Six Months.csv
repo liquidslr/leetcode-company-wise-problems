@@ -1,2 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Coin Change,100.0,0.004930609010765978,https://leetcode.com/problems/coin-change,"Array, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack"
+EASY,Valid Parentheses,100.0,0.004556229495840655,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"

@@ -1,4 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Minimize the Maximum Difference of Pairs,100.0,0.005085821362375938,https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs,"Array, Binary Search, Dynamic Programming, Greedy, Sorting"
-MEDIUM,Jump Game,78.6,0.00416690960420493,https://leetcode.com/problems/jump-game,"Array, Dynamic Programming, Greedy"
-HARD,Trapping Rain Water,69.8,0.0068422545178338625,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"
+MEDIUM,Minimize the Maximum Difference of Pairs,100.0,0.005062955676092975,https://leetcode.com/problems/minimize-the-maximum-difference-of-pairs,"Array, Binary Search, Dynamic Programming, Greedy, Sorting"
+MEDIUM,Jump Game II,82.3,0.004388436882128103,https://leetcode.com/problems/jump-game-ii,"Array, Dynamic Programming, Greedy"
+MEDIUM,Ones and Zeroes,65.4,0.00541427202380101,https://leetcode.com/problems/ones-and-zeroes,"Array, String, Dynamic Programming, Knapsack Problem, 0-1 Knapsack"
+MEDIUM,Diagonal Traverse,62.2,0.006762943418622145,https://leetcode.com/problems/diagonal-traverse,"Array, Matrix, Simulation"
+MEDIUM,Find K Closest Elements,59.4,0.005033606198130947,https://leetcode.com/problems/find-k-closest-elements,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)"
+MEDIUM,Jump Game,58.1,0.004186836012737841,https://leetcode.com/problems/jump-game,"Array, Dynamic Programming, Greedy"
+HARD,Trapping Rain Water,36.2,0.006865044604145107,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"

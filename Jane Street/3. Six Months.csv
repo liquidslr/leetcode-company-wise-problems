@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+EASY,Add Strings,100.0,0.005232026745501902,https://leetcode.com/problems/add-strings,"Math, String, Simulation"

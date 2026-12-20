@@ -1,7 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Basic Calculator,100.0,0.004727951868672598,https://leetcode.com/problems/basic-calculator,"Math, String, Stack, Recursion"
-MEDIUM,Basic Calculator II,97.8,0.004727707403219298,https://leetcode.com/problems/basic-calculator-ii,"Math, String, Stack"
-EASY,Valid Word Abbreviation,89.2,0.00370389684030397,https://leetcode.com/problems/valid-word-abbreviation,"Two Pointers, String"
-HARD,Regular Expression Matching,80.7,0.0031989400029750177,https://leetcode.com/problems/regular-expression-matching,"String, Dynamic Programming, Recursion"
-EASY,Valid Parentheses,74.6,0.004534115623893582,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-MEDIUM,Design Browser History,66.1,0.007860303770986989,https://leetcode.com/problems/design-browser-history,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream"
+HARD,Basic Calculator,100.0,0.00473970832222321,https://leetcode.com/problems/basic-calculator,"Math, String, Stack, Recursion"
+MEDIUM,Basic Calculator II,96.0,0.00474030923422031,https://leetcode.com/problems/basic-calculator-ii,"Math, String, Stack"
+EASY,Valid Word Abbreviation,87.2,0.003704222497193977,https://leetcode.com/problems/valid-word-abbreviation,"Two Pointers, String"
+HARD,Regular Expression Matching,81.1,0.003232625855840447,https://leetcode.com/problems/regular-expression-matching,"String, Dynamic Programming, Recursion"
+EASY,Valid Parentheses,77.4,0.004556236603358929,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"

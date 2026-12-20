@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Design a 3D Binary Matrix with Efficient Layer Tracking,100.0,0.006654840344652813,https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking,"Array, Hash Table, Design, Heap (Priority Queue), Matrix, Ordered Set"
-EASY,Construct Uniform Parity Array I,97.6,0.008576418989406248,https://leetcode.com/problems/construct-uniform-parity-array-i,"Array, Math"
-MEDIUM,Number of Divisible Substrings,95.0,0.007477494732809806,https://leetcode.com/problems/number-of-divisible-substrings,"Hash Table, String, Counting, Prefix Sum"
-MEDIUM,Construct Uniform Parity Array II,95.0,0.006635409393120617,https://leetcode.com/problems/construct-uniform-parity-array-ii,"Array, Math"
-EASY,Single Number,73.1,0.00784339476143952,https://leetcode.com/problems/single-number,"Array, Bit Manipulation"
+EASY,Construct Uniform Parity Array I,100.0,0.008579018757344088,https://leetcode.com/problems/construct-uniform-parity-array-i,"Array, Math"
+MEDIUM,Number of Divisible Substrings,98.5,0.007462799020531173,https://leetcode.com/problems/number-of-divisible-substrings,"Hash Table, String, Counting, Prefix Sum"
+MEDIUM,Construct Uniform Parity Array II,98.5,0.00663786926911677,https://leetcode.com/problems/construct-uniform-parity-array-ii,"Array, Math"
+MEDIUM,Design a 3D Binary Matrix with Efficient Layer Tracking,73.7,0.006626506024096385,https://leetcode.com/problems/design-a-3d-binary-matrix-with-efficient-layer-tracking,"Array, Hash Table, Design, Heap (Priority Queue), Matrix, Ordered Set"
+EASY,Single Number,44.5,0.00785900794967187,https://leetcode.com/problems/single-number,"Array, Bit Manipulation"

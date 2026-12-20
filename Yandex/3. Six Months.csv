@@ -1,26 +1,18 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Maximize Distance to Closest Person,100.0,0.005014144723563999,https://leetcode.com/problems/maximize-distance-to-closest-person,Array
-MEDIUM,Longest Subarray of 1's After Deleting One Element,96.6,0.007164373235285464,https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element,"Array, Dynamic Programming, Sliding Window"
-EASY,Valid Palindrome II,96.6,0.004491378326989291,https://leetcode.com/problems/valid-palindrome-ii,"Two Pointers, String, Greedy"
-EASY,Summary Ranges,92.7,0.0054872901794977514,https://leetcode.com/problems/summary-ranges,Array
-MEDIUM,String Compression,92.7,0.0060966499595730425,https://leetcode.com/problems/string-compression,"Two Pointers, String"
-MEDIUM,Merge Intervals,88.0,0.005302562140417426,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-MEDIUM,Longest Substring Without Repeating Characters,82.3,0.004001911943480302,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Interval List Intersections,82.3,0.0073251283996731646,https://leetcode.com/problems/interval-list-intersections,"Array, Two Pointers, Sweep Line"
-MEDIUM,Longest Palindromic Substring,75.0,0.0038866746050618384,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
-EASY,Longest Strictly Increasing or Strictly Decreasing Subarray,75.0,0.006480134709460145,https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray,Array
-MEDIUM,Permutation in String,75.0,0.004992714672574866,https://leetcode.com/problems/permutation-in-string,"Hash Table, Two Pointers, String, Sliding Window"
-MEDIUM,Subarray Sum Equals K,64.7,0.004835083229616944,https://leetcode.com/problems/subarray-sum-equals-k,"Array, Hash Table, Prefix Sum"
-MEDIUM,Find K Closest Elements,64.7,0.0050199877544247155,https://leetcode.com/problems/find-k-closest-elements,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)"
-MEDIUM,Number of Islands,64.7,0.00653144764809101,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-EASY,Palindrome Number,64.7,0.006104356028043827,https://leetcode.com/problems/palindrome-number,Math
-MEDIUM,Binary Tree Right Side View,64.7,0.007143266865577293,https://leetcode.com/problems/binary-tree-right-side-view,"Tree, Depth-First Search, Breadth-First Search, Binary Tree"
-EASY,First Unique Character in a String,64.7,0.006654136015217337,https://leetcode.com/problems/first-unique-character-in-a-string,"Hash Table, String, Queue, Counting"
-MEDIUM,Max Consecutive Ones III,64.7,0.006860492176939046,https://leetcode.com/problems/max-consecutive-ones-iii,"Array, Binary Search, Sliding Window, Prefix Sum"
-EASY,Symmetric Tree,64.7,0.006218975469698275,https://leetcode.com/problems/symmetric-tree,"Tree, Depth-First Search, Breadth-First Search, Binary Tree"
-MEDIUM,Insert Delete GetRandom O(1),64.7,0.005556922188537606,https://leetcode.com/problems/insert-delete-getrandom-o1,"Array, Hash Table, Math, Design, Randomized"
-EASY,Merge Sorted Array,64.7,0.005590676703728125,https://leetcode.com/problems/merge-sorted-array,"Array, Two Pointers, Sorting"
-MEDIUM,Longest Repeating Character Replacement,64.7,0.00608767561615917,https://leetcode.com/problems/longest-repeating-character-replacement,"Hash Table, String, Sliding Window"
-EASY,Move Zeroes,64.7,0.006450128119268205,https://leetcode.com/problems/move-zeroes,"Array, Two Pointers"
-MEDIUM,Search in Rotated Sorted Array,64.7,0.004579983879962786,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
-EASY,Squares of a Sorted Array,64.7,0.007423233652386323,https://leetcode.com/problems/squares-of-a-sorted-array,"Array, Two Pointers, Sorting"
+EASY,Valid Palindrome II,100.0,0.004506893027957157,https://leetcode.com/problems/valid-palindrome-ii,"Two Pointers, String, Greedy"
+MEDIUM,Maximize Distance to Closest Person,98.5,0.005023615787504676,https://leetcode.com/problems/maximize-distance-to-closest-person,Array
+MEDIUM,Longest Subarray of 1's After Deleting One Element,88.1,0.00717435814622982,https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element,"Array, Dynamic Programming, Sliding Window"
+MEDIUM,String Compression,87.9,0.006119327797315718,https://leetcode.com/problems/string-compression,"Two Pointers, String"
+MEDIUM,Permutation in String,82.5,0.005015828574620987,https://leetcode.com/problems/permutation-in-string,"Hash Table, Two Pointers, String, Sliding Window"
+EASY,Longest Strictly Increasing or Strictly Decreasing Subarray,77.7,0.006798638771318571,https://leetcode.com/problems/longest-strictly-increasing-or-strictly-decreasing-subarray,Array
+EASY,Summary Ranges,75.4,0.005507692013561396,https://leetcode.com/problems/summary-ranges,Array
+MEDIUM,Interval List Intersections,72.9,0.00732961203749952,https://leetcode.com/problems/interval-list-intersections,"Array, Two Pointers, Sweep Line"
+MEDIUM,Longest Substring Without Repeating Characters,72.7,0.0040269267943569146,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+MEDIUM,Find K Closest Elements,71.7,0.005033614585925305,https://leetcode.com/problems/find-k-closest-elements,"Array, Two Pointers, Binary Search, Sliding Window, Sorting, Heap (Priority Queue)"
+MEDIUM,Max Consecutive Ones III,71.5,0.006875049506082409,https://leetcode.com/problems/max-consecutive-ones-iii,"Array, Binary Search, Sliding Window, Prefix Sum"
+MEDIUM,Insert Delete GetRandom O(1),71.5,0.005564164770198102,https://leetcode.com/problems/insert-delete-getrandom-o1,"Array, Hash Table, Math, Design, Randomized"
+MEDIUM,Search in Rotated Sorted Array,70.6,0.004595865793480349,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
+EASY,Symmetric Tree,68.3,0.006242813225384722,https://leetcode.com/problems/symmetric-tree,"Tree, Depth-First Search, Breadth-First Search, Binary Tree"
+EASY,Squares of a Sorted Array,65.1,0.007433376923515634,https://leetcode.com/problems/squares-of-a-sorted-array,"Array, Two Pointers, Sorting"
+EASY,Move Zeroes,62.6,0.006462060368182698,https://leetcode.com/problems/move-zeroes,"Array, Two Pointers"
+MEDIUM,Longest Repeating Character Replacement,47.5,0.006111102466703362,https://leetcode.com/problems/longest-repeating-character-replacement,"Hash Table, String, Sliding Window"

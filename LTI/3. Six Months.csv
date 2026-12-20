@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+EASY,Merge Sorted Array,100.0,0.005613535079159979,https://leetcode.com/problems/merge-sorted-array,"Array, Two Pointers, Sorting"

@@ -1,4 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Two Sum,100.0,0.005803619385273128,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-MEDIUM,Maximum Product Subarray,100.0,0.0037223909850379296,https://leetcode.com/problems/maximum-product-subarray,"Array, Dynamic Programming"
-MEDIUM,Search in Rotated Sorted Array,100.0,0.004579982118752776,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
+MEDIUM,Search in Rotated Sorted Array,100.0,0.004595855995201548,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
+EASY,Two Sum,72.2,0.005825065721463384,https://leetcode.com/problems/two-sum,"Array, Hash Table"

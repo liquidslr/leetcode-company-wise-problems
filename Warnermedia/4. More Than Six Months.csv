@@ -1,3 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Roman to Integer,100.0,0.006731045075296292,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
-MEDIUM,Flatten Nested List Iterator,89.1,0.0065940631310244975,https://leetcode.com/problems/flatten-nested-list-iterator,"Stack, Tree, Depth-First Search, Design, Queue, Iterator"
+EASY,Roman to Integer,100.0,0.006745094517346889,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
+EASY,Two Sum,98.1,0.005825071921092559,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Flatten Nested List Iterator,90.4,0.006603497180665597,https://leetcode.com/problems/flatten-nested-list-iterator,"Stack, Tree, Depth-First Search, Design, Queue, Iterator"

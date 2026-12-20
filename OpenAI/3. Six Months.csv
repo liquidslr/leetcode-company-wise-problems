@@ -1,5 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Design Memory Allocator,100.0,0.0051036668574195535,https://leetcode.com/problems/design-memory-allocator,"Array, Hash Table, Design, Simulation"
-MEDIUM,Rotting Oranges,74.1,0.005959394495835888,https://leetcode.com/problems/rotting-oranges,"Array, Breadth-First Search, Matrix"
-MEDIUM,Design Authentication Manager,66.0,0.005885535607630959,https://leetcode.com/problems/design-authentication-manager,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Find Duplicate File in System,66.0,0.006754375346194338,https://leetcode.com/problems/find-duplicate-file-in-system,"Array, Hash Table, String"
+MEDIUM,Design Memory Allocator,100.0,0.0051377661150378805,https://leetcode.com/problems/design-memory-allocator,"Array, Hash Table, Design, Simulation"
+MEDIUM,Rotting Oranges,57.3,0.005980806140856259,https://leetcode.com/problems/rotting-oranges,"Array, Breadth-First Search, Matrix"
+MEDIUM,Find Duplicate File in System,56.7,0.006749415414326222,https://leetcode.com/problems/find-duplicate-file-in-system,"Array, Hash Table, String"

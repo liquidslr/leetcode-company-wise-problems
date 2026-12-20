@@ -1,2 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Two Sum,100.0,0.0058036186104118035,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Find the Number of Good Pairs II,100.0,0.0026961871750433276,https://leetcode.com/problems/find-the-number-of-good-pairs-ii,"Array, Hash Table"
+EASY,Two Sum,89.3,0.005825062916284933,https://leetcode.com/problems/two-sum,"Array, Hash Table"

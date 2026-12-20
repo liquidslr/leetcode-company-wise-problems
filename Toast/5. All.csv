@@ -1,6 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Find the Celebrity,100.0,0.004910578437391559,https://leetcode.com/problems/find-the-celebrity,"Two Pointers, Graph Theory, Interactive"
-MEDIUM,Best Time to Buy and Sell Stock II,91.0,0.007176549495764439,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,"Array, Dynamic Programming, Greedy"
-EASY,Best Time to Buy and Sell Stock,84.5,0.00575212444199731,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,"Array, Dynamic Programming"
-EASY,Valid Parentheses,75.5,0.004534115794435866,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Two Sum,75.5,0.005803622339319185,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Find the Celebrity,100.0,0.004913243846021878,https://leetcode.com/problems/find-the-celebrity,"Two Pointers, Graph Theory, Interactive"
+MEDIUM,Best Time to Buy and Sell Stock with Cooldown,85.6,0.006304568940665124,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown,"Array, Dynamic Programming"
+EASY,Valid Parentheses,70.9,0.004556237307508507,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+EASY,Best Time to Buy and Sell Stock,67.8,0.005768687947622513,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,"Array, Dynamic Programming"
+EASY,Two Sum,63.6,0.005825073044434503,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Best Time to Buy and Sell Stock II,53.1,0.007190724097407584,https://leetcode.com/problems/best-time-to-buy-and-sell-stock-ii,"Array, Dynamic Programming, Greedy"

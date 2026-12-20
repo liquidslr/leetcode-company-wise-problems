@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Simplify Path,100.0,0.0051686851242235795,https://leetcode.com/problems/simplify-path,"String, Stack"
-EASY,Shortest Word Distance,80.0,0.0066435645665239695,https://leetcode.com/problems/shortest-word-distance,"Array, String"
-MEDIUM,Merge Intervals,74.3,0.005302564084099654,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-EASY,Logger Rate Limiter,66.2,0.00769182624217407,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"
+MEDIUM,Simplify Path,100.0,0.0051980989892302844,https://leetcode.com/problems/simplify-path,"String, Stack"
+EASY,Shortest Word Distance,70.4,0.0066476204558416595,https://leetcode.com/problems/shortest-word-distance,"Array, String"
+MEDIUM,Merge Intervals,67.1,0.005328390921970699,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,Logger Rate Limiter,59.2,0.007695285445267663,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"

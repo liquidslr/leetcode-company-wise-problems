@@ -1,7 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Merge Intervals,100.0,0.005302564084099654,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-MEDIUM,LRU Cache,94.4,0.004825719868354599,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-EASY,Logger Rate Limiter,76.9,0.00769182624217407,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"
-MEDIUM,Design Twitter,76.9,0.0045763368093034605,https://leetcode.com/problems/design-twitter,"Hash Table, Linked List, Design, Heap (Priority Queue)"
-HARD,Reverse Nodes in k-Group,76.9,0.006751120179558395,https://leetcode.com/problems/reverse-nodes-in-k-group,"Linked List, Recursion"
-MEDIUM,Open the Lock,76.9,0.006162140141227593,https://leetcode.com/problems/open-the-lock,"Array, Hash Table, String, Breadth-First Search, Bidirectional Search"
+MEDIUM,Merge Intervals,100.0,0.005328390921970699,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,Logger Rate Limiter,94.9,0.007695285445267663,https://leetcode.com/problems/logger-rate-limiter,"Hash Table, Design, Data Stream"
+EASY,Minimum Absolute Difference,91.6,0.007519334977700115,https://leetcode.com/problems/minimum-absolute-difference,"Array, Sorting"
+HARD,Couples Holding Hands,90.5,0.006008955911889632,https://leetcode.com/problems/couples-holding-hands,"Greedy, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory"
+MEDIUM,LRU Cache,87.8,0.00485445181863746,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+HARD,Reverse Nodes in k-Group,67.3,0.00678325527080911,https://leetcode.com/problems/reverse-nodes-in-k-group,"Linked List, Recursion"

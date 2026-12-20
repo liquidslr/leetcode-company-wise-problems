@@ -1,6 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Minimum Number of Operations to Make Array Continuous,100.0,0.005172009647940754,https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous,"Array, Hash Table, Binary Search, Sliding Window"
-MEDIUM,Operations on Tree,100.0,0.004626973828342237,https://leetcode.com/problems/operations-on-tree,"Array, Hash Table, Tree, Depth-First Search, Breadth-First Search, Design"
-MEDIUM,Minimum Cost Homecoming of a Robot in a Grid,94.6,0.005190794583459966,https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid,"Array, Greedy"
-HARD,Sliding Window Maximum,77.9,0.00493674188113112,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
-MEDIUM,Find Closest Node to Given Two Nodes,77.9,0.005313428728673638,https://leetcode.com/problems/find-closest-node-to-given-two-nodes,"Depth-First Search, Graph Theory"
+HARD,Minimum Number of Operations to Make Array Continuous,100.0,0.005171552568948621,https://leetcode.com/problems/minimum-number-of-operations-to-make-array-continuous,"Array, Hash Table, Binary Search, Sliding Window"
+MEDIUM,Operations on Tree,87.1,0.00465290590405904,https://leetcode.com/problems/operations-on-tree,"Array, Hash Table, Tree, Depth-First Search, Breadth-First Search, Design"
+MEDIUM,Minimum Cost Homecoming of a Robot in a Grid,85.7,0.005198310838784467,https://leetcode.com/problems/minimum-cost-homecoming-of-a-robot-in-a-grid,"Array, Greedy"
+HARD,Sliding Window Maximum,70.0,0.004952440960459473,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"

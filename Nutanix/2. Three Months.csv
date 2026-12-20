@@ -1,5 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Minimum Operations to Halve Array Sum,100.0,0.005058312708957492,https://leetcode.com/problems/minimum-operations-to-halve-array-sum,"Array, Greedy, Heap (Priority Queue)"
-MEDIUM,LRU Cache,100.0,0.004825718862808002,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-HARD,Maximum Path Quality of a Graph,100.0,0.006323638197713517,https://leetcode.com/problems/maximum-path-quality-of-a-graph,"Array, Backtracking, Graph Theory"
-HARD,Sliding Window Maximum,100.0,0.004936745979434415,https://leetcode.com/problems/sliding-window-maximum,"Array, Queue, Sliding Window, Heap (Priority Queue), Monotonic Queue, Range Minimum/Maximum Query"
+MEDIUM,Remove All Adjacent Duplicates in String II,100.0,0.006222580149286421,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,"String, Stack"

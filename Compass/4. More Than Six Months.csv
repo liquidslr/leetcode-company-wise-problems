@@ -1,7 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Total Distance Traveled,100.0,0.004214698806891357,https://leetcode.com/problems/total-distance-traveled,"Math, Simulation"
-MEDIUM,Time Based Key-Value Store,100.0,0.005025842818764849,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-MEDIUM,Decode String,100.0,0.00633748562611614,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
-MEDIUM,Camelcase Matching,89.1,0.006615469267330114,https://leetcode.com/problems/camelcase-matching,"Array, Two Pointers, String, Trie, String Matching"
-MEDIUM,Meeting Rooms II,89.1,0.005284522651395987,https://leetcode.com/problems/meeting-rooms-ii,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum"
-HARD,Reconstruct Itinerary,89.1,0.004514236792727408,https://leetcode.com/problems/reconstruct-itinerary,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph"
+MEDIUM,Time Based Key-Value Store,100.0,0.005034708806985657,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+MEDIUM,Decode String,96.9,0.00635869958277714,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+HARD,Reconstruct Itinerary,94.5,0.004536496602027291,https://leetcode.com/problems/reconstruct-itinerary,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph"
+MEDIUM,Meeting Rooms II,92.7,0.0052908984983659904,https://leetcode.com/problems/meeting-rooms-ii,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum"

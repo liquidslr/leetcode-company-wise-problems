@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+EASY,Contains Duplicate,100.0,0.006490050006497578,https://leetcode.com/problems/contains-duplicate,"Array, Hash Table, Sorting"

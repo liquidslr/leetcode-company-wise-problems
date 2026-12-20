@@ -1,3 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Knight Dialer,100.0,0.00622709324845737,https://leetcode.com/problems/knight-dialer,Dynamic Programming
-EASY,Remove All Adjacent Duplicates In String,100.0,0.007427650730177637,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,"String, Stack"
+EASY,Remove All Adjacent Duplicates In String,100.0,0.0074521379969742455,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string,"String, Stack"
+MEDIUM,Number of Islands,76.7,0.006555241864206229,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
+MEDIUM,Knight Dialer,63.7,0.006237923984898452,https://leetcode.com/problems/knight-dialer,Dynamic Programming

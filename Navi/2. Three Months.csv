@@ -1,1 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+MEDIUM,Jump Game II,100.0,0.004388436882128103,https://leetcode.com/problems/jump-game-ii,"Array, Dynamic Programming, Greedy"

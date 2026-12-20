@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Count Integers With Even Digit Sum,100.0,0.007114868543247829,https://leetcode.com/problems/count-integers-with-even-digit-sum,"Math, Simulation"
-EASY,Average Time of Process per Machine,70.8,0.006711100721218044,https://leetcode.com/problems/average-time-of-process-per-machine,Database
-EASY,Palindrome Number,70.8,0.0061043603439269135,https://leetcode.com/problems/palindrome-number,Math
+EASY,Count Integers With Even Digit Sum,100.0,0.007133856001401568,https://leetcode.com/problems/count-integers-with-even-digit-sum,"Math, Simulation"
+EASY,Palindrome Number,38.5,0.006115955189166622,https://leetcode.com/problems/palindrome-number,Math
+EASY,Average Time of Process per Machine,34.4,0.006717260681783569,https://leetcode.com/problems/average-time-of-process-per-machine,Database

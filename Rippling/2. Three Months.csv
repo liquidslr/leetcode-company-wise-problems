@@ -1,6 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Median of Two Sorted Arrays,100.0,0.0047858381732380035,https://leetcode.com/problems/median-of-two-sorted-arrays,"Array, Binary Search, Divide and Conquer"
-MEDIUM,Count Pairs of Connectable Servers in a Weighted Tree Network,94.6,0.005600739941421304,https://leetcode.com/problems/count-pairs-of-connectable-servers-in-a-weighted-tree-network,"Array, Tree, Depth-First Search"
-EASY,Maximum Nesting Depth of the Parentheses,87.6,0.008612872708630046,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses,"String, Stack, Bracket Sequences"
-MEDIUM,Using a Robot to Print the Lexicographically Smallest String,77.8,0.0062238787865421304,https://leetcode.com/problems/using-a-robot-to-print-the-lexicographically-smallest-string,"Hash Table, String, Stack, Greedy"
-MEDIUM,Longest Substring Of All Vowels in Order,77.8,0.005260578790026813,https://leetcode.com/problems/longest-substring-of-all-vowels-in-order,"String, Sliding Window"
+EASY,Maximum Nesting Depth of the Parentheses,100.0,0.008616145292239025,https://leetcode.com/problems/maximum-nesting-depth-of-the-parentheses,"String, Stack, Bracket Sequences"

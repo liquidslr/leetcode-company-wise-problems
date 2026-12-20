@@ -1,7 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Top Travellers,100.0,0.0058134560180562135,https://leetcode.com/problems/top-travellers,Database
-EASY,Weather Type in Each Country,100.0,0.006714127352039274,https://leetcode.com/problems/weather-type-in-each-country,Database
-MEDIUM,Evaluate Boolean Expression,100.0,0.007158183185872408,https://leetcode.com/problems/evaluate-boolean-expression,Database
-MEDIUM,Restaurant Growth,100.0,0.006024805259377934,https://leetcode.com/problems/restaurant-growth,Database
-EASY,Replace Employee ID With The Unique Identifier,100.0,0.008393657566890693,https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier,Database
-MEDIUM,Maximum OR,67.6,0.0043163511880789365,https://leetcode.com/problems/maximum-or,"Array, Greedy, Bit Manipulation, Prefix Sum"
+EASY,Top Travellers,100.0,0.005843473724284768,https://leetcode.com/problems/top-travellers,Database
+EASY,Weather Type in Each Country,100.0,0.006719927645462768,https://leetcode.com/problems/weather-type-in-each-country,Database
+MEDIUM,Evaluate Boolean Expression,100.0,0.007157291777848934,https://leetcode.com/problems/evaluate-boolean-expression,Database
+MEDIUM,Restaurant Growth,100.0,0.006068906830335301,https://leetcode.com/problems/restaurant-growth,Database
+EASY,Replace Employee ID With The Unique Identifier,100.0,0.008398656281171124,https://leetcode.com/problems/replace-employee-id-with-the-unique-identifier,Database
+MEDIUM,Maximum OR,55.5,0.004190461725394897,https://leetcode.com/problems/maximum-or,"Array, Greedy, Bit Manipulation, Prefix Sum"

@@ -1,4 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Number of Islands,100.0,0.0065314533239114415,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-MEDIUM,LRU Cache,88.4,0.0048257079210811925,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Rotate Image,88.4,0.008083477709917058,https://leetcode.com/problems/rotate-image,"Array, Math, Matrix"
+MEDIUM,Number of Islands,100.0,0.0065552236289632086,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
+MEDIUM,LRU Cache,94.1,0.004854436796580192,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Decode String,92.8,0.006358699140263908,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+MEDIUM,Maximum Product Subarray,89.0,0.0037418509605161372,https://leetcode.com/problems/maximum-product-subarray,"Array, Dynamic Programming"
+MEDIUM,Rotate Image,53.8,0.008099388356375725,https://leetcode.com/problems/rotate-image,"Array, Math, Matrix"

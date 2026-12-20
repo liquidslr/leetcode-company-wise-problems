@@ -1,6 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Encrypt and Decrypt Strings,100.0,0.003913249243811601,https://leetcode.com/problems/encrypt-and-decrypt-strings,"Array, Hash Table, String, Design, Trie"
-MEDIUM,K Radius Subarray Averages,83.3,0.004656664148870424,https://leetcode.com/problems/k-radius-subarray-averages,"Array, Sliding Window"
-MEDIUM,Minimum Number of People to Teach,83.3,0.00672602303487076,https://leetcode.com/problems/minimum-number-of-people-to-teach,"Array, Hash Table, Greedy"
-MEDIUM,Task Scheduler II,74.3,0.005510435233069636,https://leetcode.com/problems/task-scheduler-ii,"Array, Hash Table, Simulation"
-HARD,Longest Increasing Path in a Matrix,74.3,0.005718813063448473,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph"
+HARD,Encrypt and Decrypt Strings,100.0,0.003942646555369837,https://leetcode.com/problems/encrypt-and-decrypt-strings,"Array, Hash Table, String, Design, Trie"
+MEDIUM,K Radius Subarray Averages,89.7,0.0046661912128516435,https://leetcode.com/problems/k-radius-subarray-averages,"Array, Sliding Window"
+MEDIUM,Minimum Number of People to Teach,89.7,0.006716559627583113,https://leetcode.com/problems/minimum-number-of-people-to-teach,"Array, Hash Table, Greedy"
+MEDIUM,Task Scheduler II,66.7,0.005523286914807337,https://leetcode.com/problems/task-scheduler-ii,"Array, Hash Table, Simulation"
+HARD,Longest Increasing Path in a Matrix,60.1,0.005735548857205893,https://leetcode.com/problems/longest-increasing-path-in-a-matrix,"Array, Dynamic Programming, Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Memoization, Matrix, Directed Acyclic Graph"
+MEDIUM,Grid Teleportation Traversal,50.3,0.002443467435667124,https://leetcode.com/problems/grid-teleportation-traversal,"Array, Hash Table, Breadth-First Search, Matrix"

@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Valid Parentheses,100.0,0.004534115794435866,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Ransom Note,74.1,0.006656118581889899,https://leetcode.com/problems/ransom-note,"Hash Table, String, Counting"
-MEDIUM,LRU Cache,66.0,0.00482572276559634,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Min Stack,66.0,0.005879070763921007,https://leetcode.com/problems/min-stack,"Stack, Design"
+EASY,Valid Parentheses,100.0,0.004556237307508507,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+MEDIUM,Min Stack,73.5,0.005897788611455445,https://leetcode.com/problems/min-stack,"Stack, Design"
+MEDIUM,LRU Cache,54.6,0.004854456341611791,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+EASY,Ransom Note,47.0,0.006671232948144078,https://leetcode.com/problems/ransom-note,"Hash Table, String, Counting"

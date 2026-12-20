@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Valid Sudoku,100.0,0.006525287962509685,https://leetcode.com/problems/valid-sudoku,"Array, Hash Table, Matrix"
-EASY,Alternating Groups I,97.5,0.006921552091393596,https://leetcode.com/problems/alternating-groups-i,"Array, Sliding Window"
-MEDIUM,Alternating Groups II,97.5,0.006001526706404862,https://leetcode.com/problems/alternating-groups-ii,"Array, Sliding Window"
+EASY,Alternating Groups I,100.0,0.00693787630229582,https://leetcode.com/problems/alternating-groups-i,"Array, Sliding Window"
+MEDIUM,Alternating Groups II,100.0,0.006005910921754809,https://leetcode.com/problems/alternating-groups-ii,"Array, Sliding Window"
+MEDIUM,Valid Sudoku,75.7,0.006543485698661461,https://leetcode.com/problems/valid-sudoku,"Array, Hash Table, Matrix"

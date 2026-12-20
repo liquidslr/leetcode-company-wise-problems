@@ -1,5 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Maximize the Number of Target Nodes After Connecting Trees I,100.0,0.006901033472904616,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-i,"Tree, Depth-First Search, Breadth-First Search"
-HARD,Maximize the Number of Target Nodes After Connecting Trees II,100.0,0.007254895951454228,https://leetcode.com/problems/maximize-the-number-of-target-nodes-after-connecting-trees-ii,"Tree, Depth-First Search, Breadth-First Search"
-EASY,Reverse Linked List,65.4,0.008116099171587073,https://leetcode.com/problems/reverse-linked-list,"Linked List, Recursion"
-MEDIUM,Group Anagrams,65.4,0.007344443377157138,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
+EASY,Reverse Linked List,100.0,0.008128549874533488,https://leetcode.com/problems/reverse-linked-list,"Linked List, Recursion"

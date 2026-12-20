@@ -1,8 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Decode String,100.0,0.006337481712669462,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
-MEDIUM,Clone Graph,98.2,0.006640734533539656,https://leetcode.com/problems/clone-graph,"Hash Table, Depth-First Search, Breadth-First Search, Graph Theory"
-MEDIUM,Time Based Key-Value Store,91.5,0.005025842786660513,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-MEDIUM,Letter Combinations of a Phone Number,77.1,0.006703749726347986,https://leetcode.com/problems/letter-combinations-of-a-phone-number,"Hash Table, String, Backtracking"
-MEDIUM,My Calendar I,62.6,0.005842548951284074,https://leetcode.com/problems/my-calendar-i,"Array, Binary Search, Design, Segment Tree, Ordered Set"
-MEDIUM,Validate IP Address,62.6,0.002858906655935261,https://leetcode.com/problems/validate-ip-address,String
-MEDIUM,Bulls and Cows,62.6,0.005313798754210995,https://leetcode.com/problems/bulls-and-cows,"Hash Table, String, Counting"
+MEDIUM,Time Based Key-Value Store,100.0,0.005034696546549361,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+MEDIUM,Decode String,81.1,0.006358691331132038,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+MEDIUM,Clone Graph,81.1,0.006668018739927482,https://leetcode.com/problems/clone-graph,"Hash Table, Depth-First Search, Breadth-First Search, Graph Theory"
+MEDIUM,Letter Combinations of a Phone Number,57.1,0.0067283266254663625,https://leetcode.com/problems/letter-combinations-of-a-phone-number,"Hash Table, String, Backtracking"
+MEDIUM,Bulls and Cows,46.5,0.0053311460382758,https://leetcode.com/problems/bulls-and-cows,"Hash Table, String, Counting"
+MEDIUM,My Calendar I,45.5,0.005848441600851465,https://leetcode.com/problems/my-calendar-i,"Array, Binary Search, Design, Segment Tree, Ordered Set"
+MEDIUM,Validate IP Address,30.7,0.002870870658984887,https://leetcode.com/problems/validate-ip-address,String

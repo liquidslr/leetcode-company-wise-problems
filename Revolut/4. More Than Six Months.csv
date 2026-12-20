@@ -1,9 +1,8 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Longest Common Prefix,100.0,0.004853663857744087,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
-MEDIUM,Perfect Squares,93.5,0.005699503150130614,https://leetcode.com/problems/perfect-squares,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack"
-MEDIUM,Reverse Linked List II,89.4,0.00526381307704386,https://leetcode.com/problems/reverse-linked-list-ii,Linked List
-EASY,Binary Tree Paths,89.4,0.0069528567047916915,https://leetcode.com/problems/binary-tree-paths,"String, Backtracking, Tree, Depth-First Search, Binary Tree"
-MEDIUM,Find All Anagrams in a String,77.8,0.005470393475933573,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
-MEDIUM,Restaurant Growth,77.8,0.006024805259377934,https://leetcode.com/problems/restaurant-growth,Database
-EASY,Missing Number,68.6,0.007285160475282766,https://leetcode.com/problems/missing-number,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting"
-MEDIUM,Simple Bank System,68.6,0.00694278740420452,https://leetcode.com/problems/simple-bank-system,"Array, Hash Table, Design, Simulation"
+EASY,Longest Common Prefix,100.0,0.004876167350726979,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
+MEDIUM,Perfect Squares,99.7,0.005709508879801869,https://leetcode.com/problems/perfect-squares,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack"
+MEDIUM,Reverse Linked List II,90.8,0.005294482949024557,https://leetcode.com/problems/reverse-linked-list-ii,Linked List
+EASY,Binary Tree Paths,84.3,0.0069735883304367806,https://leetcode.com/problems/binary-tree-paths,"String, Backtracking, Tree, Depth-First Search, Binary Tree"
+MEDIUM,Find All Anagrams in a String,80.3,0.005491342237686061,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
+MEDIUM,Restaurant Growth,74.7,0.006068906830335301,https://leetcode.com/problems/restaurant-growth,Database
+EASY,Missing Number,70.2,0.007308107636390767,https://leetcode.com/problems/missing-number,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting"

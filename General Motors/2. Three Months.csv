@@ -1,2 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Merge Intervals,100.0,0.005302573263470528,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+MEDIUM,Implement Trie (Prefix Tree),100.0,0.007035404388614857,https://leetcode.com/problems/implement-trie-prefix-tree,"Hash Table, String, Design, Trie"
+MEDIUM,Merge Intervals,81.7,0.005328380681664123,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"

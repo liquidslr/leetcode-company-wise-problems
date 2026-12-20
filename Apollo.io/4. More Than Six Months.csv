@@ -1,3 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Evaluate Reverse Polish Notation,100.0,0.005897491477328709,https://leetcode.com/problems/evaluate-reverse-polish-notation,"Array, Math, Stack"
-MEDIUM,Capacity To Ship Packages Within D Days,100.0,0.007481775967306992,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,"Array, Binary Search"
+MEDIUM,Capacity To Ship Packages Within D Days,100.0,0.007497703378990504,https://leetcode.com/problems/capacity-to-ship-packages-within-d-days,"Array, Binary Search"

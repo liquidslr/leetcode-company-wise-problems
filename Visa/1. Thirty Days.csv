@@ -1,2 +1,2 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Minimum Cost to Move Between Indices,100.0,0.004930644225188624,https://leetcode.com/problems/minimum-cost-to-move-between-indices,"Array, Greedy, Prefix Sum"
+Difficulty,Title,Frequency,Acceptance Rate,Link
+MEDIUM,Minimum Operations to Make Array Palindromic,100.0,0.0046426102130181415,https://leetcode.com/problems/minimum-operations-to-make-array-palindromic

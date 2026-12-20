@@ -1,6 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Break a Palindrome,100.0,0.005163866550886599,https://leetcode.com/problems/break-a-palindrome,"String, Greedy"
-MEDIUM,Group Anagrams,92.1,0.007344441531412234,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
-MEDIUM,Container With Most Water,92.1,0.006103881944600095,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"
-MEDIUM,Permutations,92.1,0.008243487627480433,https://leetcode.com/problems/permutations,"Array, Backtracking"
-MEDIUM,Top K Frequent Elements,81.0,0.006757427648792895,https://leetcode.com/problems/top-k-frequent-elements,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect"
+MEDIUM,Top K Frequent Elements,100.0,0.006784067871909443,https://leetcode.com/problems/top-k-frequent-elements,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect"
+MEDIUM,Break a Palindrome,97.8,0.005166160204811678,https://leetcode.com/problems/break-a-palindrome,"String, Greedy"
+MEDIUM,Permutations,93.6,0.008254622175013328,https://leetcode.com/problems/permutations,"Array, Backtracking"
+MEDIUM,Group Anagrams,87.0,0.007363406646299496,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
+MEDIUM,Longest Consecutive Sequence,79.1,0.004732318782795792,https://leetcode.com/problems/longest-consecutive-sequence,"Array, Hash Table, Union-Find"
+MEDIUM,Container With Most Water,43.3,0.006128110171698628,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"

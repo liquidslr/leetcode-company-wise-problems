@@ -1,4 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Cache With Time Limit,100.0,0.007636970303636972,https://leetcode.com/problems/cache-with-time-limit,
-MEDIUM,Time Based Key-Value Store,74.7,0.005025854920509707,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-MEDIUM,Longest Substring Without Repeating Characters,74.7,0.004001909965539573,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+MEDIUM,Longest Substring Without Repeating Characters,100.0,0.004026919797981383,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+MEDIUM,Cache With Time Limit,85.7,0.007643197502464674,https://leetcode.com/problems/cache-with-time-limit,

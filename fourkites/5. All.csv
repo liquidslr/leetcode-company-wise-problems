@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Longest Unequal Adjacent Groups Subsequence II,100.0,0.005131204706025047,https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii,"Array, String, Dynamic Programming"
-MEDIUM,Longest Subarray With Maximum Bitwise AND,100.0,0.006535606738622138,https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and,"Array, Bit Manipulation, Brainteaser"
-EASY,Longest Unequal Adjacent Groups Subsequence I,100.0,0.006675669970750032,https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-i,"Array, String, Dynamic Programming, Greedy"
+MEDIUM,Longest Unequal Adjacent Groups Subsequence II,100.0,0.005135843098347862,https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-ii,"Array, String, Dynamic Programming"
+MEDIUM,Longest Subarray With Maximum Bitwise AND,100.0,0.006535366564140138,https://leetcode.com/problems/longest-subarray-with-maximum-bitwise-and,"Array, Bit Manipulation, Brainteaser"
+EASY,Longest Unequal Adjacent Groups Subsequence I,100.0,0.006676530834790865,https://leetcode.com/problems/longest-unequal-adjacent-groups-subsequence-i,"Array, String, Dynamic Programming, Greedy"

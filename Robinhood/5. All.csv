@@ -1,16 +1,16 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Top K Frequent Words,100.0,0.00607404881439102,https://leetcode.com/problems/top-k-frequent-words,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting"
-MEDIUM,Ways to Split Array Into Three Subarrays,95.3,0.003472537053182215,https://leetcode.com/problems/ways-to-split-array-into-three-subarrays,"Array, Two Pointers, Binary Search, Prefix Sum"
-MEDIUM,Restore the Array From Adjacent Pairs,95.3,0.007519786380633956,https://leetcode.com/problems/restore-the-array-from-adjacent-pairs,"Array, Hash Table, Depth-First Search"
-MEDIUM,Brightest Position on Street,92.6,0.006066923558278168,https://leetcode.com/problems/brightest-position-on-street,"Array, Sorting, Prefix Sum, Ordered Set"
-MEDIUM,Count Good Meals,92.6,0.003328449286354547,https://leetcode.com/problems/count-good-meals,"Array, Hash Table"
-MEDIUM,Number of Orders in the Backlog,92.6,0.005480229559589422,https://leetcode.com/problems/number-of-orders-in-the-backlog,"Array, Heap (Priority Queue), Simulation"
-MEDIUM,Check if There is a Valid Path in a Grid,92.6,0.006453708842027378,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-MEDIUM,Capital Gain/Loss,92.6,0.008472829607129296,https://leetcode.com/problems/capital-gainloss,Database
-EASY,Count the Number of Consistent Strings,92.6,0.008856681905798408,https://leetcode.com/problems/count-the-number-of-consistent-strings,"Array, Hash Table, String, Bit Manipulation, Counting"
-HARD,Text Justification,89.5,0.00524533758074244,https://leetcode.com/problems/text-justification,"Array, String, Simulation"
-MEDIUM,Minesweeper,76.5,0.006902232236938091,https://leetcode.com/problems/minesweeper,"Array, Depth-First Search, Breadth-First Search, Matrix"
-MEDIUM,Top K Frequent Elements,76.5,0.006757424996843381,https://leetcode.com/problems/top-k-frequent-elements,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect"
-MEDIUM,Employee Importance,69.8,0.006990672217903806,https://leetcode.com/problems/employee-importance,"Array, Hash Table, Tree, Depth-First Search, Breadth-First Search"
-EASY,Best Time to Buy and Sell Stock,60.4,0.005752127019869244,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,"Array, Dynamic Programming"
-EASY,Defanging an IP Address,60.4,0.009017843073917085,https://leetcode.com/problems/defanging-an-ip-address,String
+MEDIUM,Ways to Split Array Into Three Subarrays,100.0,0.003480298273155416,https://leetcode.com/problems/ways-to-split-array-into-three-subarrays,"Array, Two Pointers, Binary Search, Prefix Sum"
+MEDIUM,Restore the Array From Adjacent Pairs,100.0,0.007522070682378857,https://leetcode.com/problems/restore-the-array-from-adjacent-pairs,"Array, Hash Table, Depth-First Search"
+MEDIUM,Brightest Position on Street,98.7,0.006063420374670016,https://leetcode.com/problems/brightest-position-on-street,"Array, Sorting, Prefix Sum, Ordered Set"
+MEDIUM,Count Good Meals,98.7,0.003340560430229267,https://leetcode.com/problems/count-good-meals,"Array, Hash Table"
+MEDIUM,Number of Orders in the Backlog,98.7,0.005513020361307474,https://leetcode.com/problems/number-of-orders-in-the-backlog,"Array, Heap (Priority Queue), Simulation"
+MEDIUM,Check if There is a Valid Path in a Grid,98.7,0.006451573940401351,https://leetcode.com/problems/check-if-there-is-a-valid-path-in-a-grid,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
+MEDIUM,Capital Gain/Loss,98.7,0.008483744637988226,https://leetcode.com/problems/capital-gainloss,Database
+EASY,Count the Number of Consistent Strings,98.7,0.00885732646352976,https://leetcode.com/problems/count-the-number-of-consistent-strings,"Array, Hash Table, String, Bit Manipulation, Counting"
+MEDIUM,Top K Frequent Words,85.5,0.006089388300240406,https://leetcode.com/problems/top-k-frequent-words,"Array, Hash Table, String, Trie, Sorting, Heap (Priority Queue), Bucket Sort, Counting"
+HARD,Text Justification,71.2,0.005280636129071961,https://leetcode.com/problems/text-justification,"Array, String, Simulation"
+MEDIUM,Minesweeper,60.2,0.00691372054277377,https://leetcode.com/problems/minesweeper,"Array, Depth-First Search, Breadth-First Search, Matrix"
+MEDIUM,Top K Frequent Elements,59.4,0.006784063266267729,https://leetcode.com/problems/top-k-frequent-elements,"Array, Hash Table, Divide and Conquer, Sorting, Heap (Priority Queue), Bucket Sort, Counting, Quickselect"
+MEDIUM,Employee Importance,55.2,0.007001267862331282,https://leetcode.com/problems/employee-importance,"Array, Hash Table, Tree, Depth-First Search, Breadth-First Search"
+EASY,Best Time to Buy and Sell Stock,43.4,0.0057686892123350085,https://leetcode.com/problems/best-time-to-buy-and-sell-stock,"Array, Dynamic Programming"
+EASY,Defanging an IP Address,14.8,0.009020426131019676,https://leetcode.com/problems/defanging-an-ip-address,String

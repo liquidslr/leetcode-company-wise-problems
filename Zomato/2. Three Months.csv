@@ -1,3 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Minimize Malware Spread,100.0,0.004354806557800992,https://leetcode.com/problems/minimize-malware-spread,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory"
-MEDIUM,Maximum Xor Product,88.9,0.0030637720488466756,https://leetcode.com/problems/maximum-xor-product,"Math, Greedy, Bit Manipulation"
+HARD,Minimize Malware Spread,100.0,0.004362522289892956,https://leetcode.com/problems/minimize-malware-spread,"Array, Hash Table, Depth-First Search, Breadth-First Search, Union-Find, Graph Theory"
+MEDIUM,Longest String Chain,90.2,0.006364057351102122,https://leetcode.com/problems/longest-string-chain,"Array, Hash Table, Two Pointers, String, Dynamic Programming, Sorting"

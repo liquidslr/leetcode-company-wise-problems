@@ -1,4 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Design Hit Counter,100.0,0.006977371632636608,https://leetcode.com/problems/design-hit-counter,"Array, Binary Search, Design, Queue, Data Stream"
-MEDIUM,Find All Anagrams in a String,89.9,0.005470378491879417,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
-MEDIUM,IP to CIDR,70.3,0.005423994777740118,https://leetcode.com/problems/ip-to-cidr,"String, Bit Manipulation"
+MEDIUM,Design Hit Counter,100.0,0.006983131969810005,https://leetcode.com/problems/design-hit-counter,"Array, Binary Search, Design, Queue, Data Stream"
+MEDIUM,Design Tic-Tac-Toe,90.7,0.005876787559132184,https://leetcode.com/problems/design-tic-tac-toe,"Array, Hash Table, Design, Matrix, Simulation"
+MEDIUM,IP to CIDR,89.7,0.0054332297559949,https://leetcode.com/problems/ip-to-cidr,"String, Bit Manipulation"
+MEDIUM,Find All Anagrams in a String,82.3,0.0054913287749074665,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
+MEDIUM,RLE Iterator,75.1,0.0059775641025641025,https://leetcode.com/problems/rle-iterator,"Array, Design, Counting, Iterator"

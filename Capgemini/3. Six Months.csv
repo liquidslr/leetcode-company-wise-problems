@@ -1,2 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Two Sum,100.0,0.00580361930498598,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+EASY,Contains Duplicate,100.0,0.006490050006497578,https://leetcode.com/problems/contains-duplicate,"Array, Hash Table, Sorting"
+EASY,Squares of a Sorted Array,93.7,0.0074333746865700556,https://leetcode.com/problems/squares-of-a-sorted-array,"Array, Two Pointers, Sorting"
+MEDIUM,Rotate Array,85.3,0.004592959884969315,https://leetcode.com/problems/rotate-array,"Array, Math, Two Pointers"

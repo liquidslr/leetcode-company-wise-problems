@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,The Number of Rich Customers,100.0,0.007732285734880704,https://leetcode.com/problems/the-number-of-rich-customers,Database
-MEDIUM,Longest Substring Without Repeating Characters,84.2,0.004001911635669553,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Longest Palindromic Substring,77.6,0.0038866738149183288,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
-MEDIUM,Group Anagrams,68.3,0.007344443377157138,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
-MEDIUM,Merge Intervals,68.3,0.005302558667894053,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+EASY,The Number of Rich Customers,100.0,0.007738047025752199,https://leetcode.com/problems/the-number-of-rich-customers,Database
+MEDIUM,Longest Palindromic Substring,58.7,0.0039116728539533765,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
+MEDIUM,Longest Substring Without Repeating Characters,57.7,0.0040269287242528425,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
+MEDIUM,Group Anagrams,49.1,0.007363405797052381,https://leetcode.com/problems/group-anagrams,"Array, Hash Table, String, Sorting"
+MEDIUM,Merge Intervals,34.5,0.005328396756397105,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"

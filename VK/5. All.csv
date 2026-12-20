@@ -1,13 +1,12 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Maximize Distance to Closest Person,100.0,0.005014144723563999,https://leetcode.com/problems/maximize-distance-to-closest-person,Array
-EASY,Valid Parentheses,84.0,0.004534117415370311,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Two Sum,84.0,0.005803622308911278,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-EASY,Move Zeroes,77.4,0.006450128371025824,https://leetcode.com/problems/move-zeroes,"Array, Two Pointers"
-EASY,Summary Ranges,77.4,0.00548729070474973,https://leetcode.com/problems/summary-ranges,Array
-MEDIUM,Longest Subarray of 1's After Deleting One Element,77.4,0.007164373235285464,https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element,"Array, Dynamic Programming, Sliding Window"
-EASY,Valid Palindrome,68.0,0.005452924144923419,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
-MEDIUM,Longest Substring Without Repeating Characters,68.0,0.004001913168512742,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Compare Version Numbers,68.0,0.004713094428566315,https://leetcode.com/problems/compare-version-numbers,"Two Pointers, String"
-MEDIUM,Merge Intervals,68.0,0.0053025648312917985,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-EASY,Symmetric Tree,68.0,0.006218974931496199,https://leetcode.com/problems/symmetric-tree,"Tree, Depth-First Search, Breadth-First Search, Binary Tree"
-MEDIUM,Permutation in String,68.0,0.004992714672574866,https://leetcode.com/problems/permutation-in-string,"Hash Table, Two Pointers, String, Sliding Window"
+MEDIUM,Maximize Distance to Closest Person,100.0,0.005023599164926931,https://leetcode.com/problems/maximize-distance-to-closest-person,Array
+EASY,Symmetric Tree,85.9,0.006242813225384722,https://leetcode.com/problems/symmetric-tree,"Tree, Depth-First Search, Breadth-First Search, Binary Tree"
+EASY,Two Sum,77.6,0.005825071921092559,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+EASY,Valid Parentheses,72.4,0.004556237883374359,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+MEDIUM,Longest Subarray of 1's After Deleting One Element,69.1,0.00717435814622982,https://leetcode.com/problems/longest-subarray-of-1s-after-deleting-one-element,"Array, Dynamic Programming, Sliding Window"
+EASY,Valid Palindrome,66.3,0.0054845238125459965,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+MEDIUM,Permutation in String,66.0,0.005015828574620987,https://leetcode.com/problems/permutation-in-string,"Hash Table, Two Pointers, String, Sliding Window"
+EASY,Summary Ranges,65.2,0.005507692013561396,https://leetcode.com/problems/summary-ranges,Array
+EASY,Move Zeroes,62.1,0.006462059981505176,https://leetcode.com/problems/move-zeroes,"Array, Two Pointers"
+MEDIUM,Compare Version Numbers,59.7,0.00473184453990596,https://leetcode.com/problems/compare-version-numbers,"Two Pointers, String"
+MEDIUM,Longest Substring Without Repeating Characters,48.3,0.004026926058697699,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"

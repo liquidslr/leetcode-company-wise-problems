@@ -1,7 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Longest Harmonious Subsequence,100.0,0.006523316783734345,https://leetcode.com/problems/longest-harmonious-subsequence,"Array, Hash Table, Sliding Window, Sorting, Counting"
-EASY,Distribute Candies,97.4,0.007178236317108491,https://leetcode.com/problems/distribute-candies,"Array, Hash Table"
-MEDIUM,Shortest Unsorted Continuous Subarray,97.4,0.0038707206044318308,https://leetcode.com/problems/shortest-unsorted-continuous-subarray,"Array, Two Pointers, Stack, Greedy, Sorting, Monotonic Stack"
-MEDIUM,Largest Time for Given Digits,97.4,0.003623100898615646,https://leetcode.com/problems/largest-time-for-given-digits,"Array, String, Backtracking, Enumeration"
-MEDIUM,Course Schedule,66.8,0.005241161653431614,https://leetcode.com/problems/course-schedule,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
-MEDIUM,Time Based Key-Value Store,66.8,0.005025855048986389,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+EASY,Distribute Candies,100.0,0.007195346786148407,https://leetcode.com/problems/distribute-candies,"Array, Hash Table"
+MEDIUM,Shortest Unsorted Continuous Subarray,100.0,0.003882477192988924,https://leetcode.com/problems/shortest-unsorted-continuous-subarray,"Array, Two Pointers, Stack, Greedy, Sorting, Monotonic Stack"
+EASY,Longest Harmonious Subsequence,100.0,0.006536766508048814,https://leetcode.com/problems/longest-harmonious-subsequence,"Array, Hash Table, Sliding Window, Sorting, Counting"
+MEDIUM,Largest Time for Given Digits,100.0,0.0036304044022775483,https://leetcode.com/problems/largest-time-for-given-digits,"Array, String, Backtracking, Enumeration"
+MEDIUM,Time Based Key-Value Store,32.9,0.005034699422825074,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"

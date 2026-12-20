@@ -1,6 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Count Pairs With XOR in a Range,100.0,0.004689496910856134,https://leetcode.com/problems/count-pairs-with-xor-in-a-range,"Array, Bit Manipulation, Trie"
-MEDIUM,Flower Planting With No Adjacent,70.6,0.005440791958753783,https://leetcode.com/problems/flower-planting-with-no-adjacent,"Depth-First Search, Breadth-First Search, Graph Theory, Graph Coloring"
-MEDIUM,Maximum Subarray,70.6,0.00539935960170864,https://leetcode.com/problems/maximum-subarray,"Array, Divide and Conquer, Dynamic Programming"
-MEDIUM,3Sum,70.6,0.004007312932178484,https://leetcode.com/problems/3sum,"Array, Two Pointers, Sorting"
-MEDIUM,Min Stack,70.6,0.005879072836885574,https://leetcode.com/problems/min-stack,"Stack, Design"
+HARD,Count Pairs With XOR in a Range,100.0,0.0047052898475217955,https://leetcode.com/problems/count-pairs-with-xor-in-a-range,"Array, Bit Manipulation, Trie"
+MEDIUM,Min Stack,50.4,0.005897788611455445,https://leetcode.com/problems/min-stack,"Stack, Design"

@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Two Sum,100.0,0.005803622953737174,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-EASY,Longest Common Prefix,83.5,0.004853663857744087,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
-EASY,Roman to Integer,73.9,0.006731049494007383,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
-EASY,Valid Palindrome,73.9,0.005452920157418918,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+EASY,Valid Palindrome,100.0,0.005484518787575743,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+EASY,Two Sum,96.5,0.005825071832648786,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+EASY,Longest Common Prefix,72.7,0.004876167220462562,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
+EASY,Roman to Integer,70.5,0.006745090934171207,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"

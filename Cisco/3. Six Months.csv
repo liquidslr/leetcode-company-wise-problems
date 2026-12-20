@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,LRU Cache,100.0,0.004825707154314651,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-HARD,Shortest Path in a Grid with Obstacles Elimination,87.8,0.004678137263147204,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,"Array, Breadth-First Search, Matrix"
-MEDIUM,Contiguous Array,87.8,0.0052618855482160585,https://leetcode.com/problems/contiguous-array,"Array, Hash Table, Prefix Sum"
-MEDIUM,Container With Most Water,87.8,0.0061038870945200226,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"
+MEDIUM,LRU Cache,100.0,0.004854436796580192,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Linked List Cycle II,97.6,0.005973865146960196,https://leetcode.com/problems/linked-list-cycle-ii,"Hash Table, Linked List, Two Pointers, Floyd's Cycle Finding Algorithm"
+HARD,Shortest Path in a Grid with Obstacles Elimination,95.2,0.004691752778319361,https://leetcode.com/problems/shortest-path-in-a-grid-with-obstacles-elimination,"Array, Breadth-First Search, Matrix"
+MEDIUM,Container With Most Water,77.1,0.006128100525367763,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"

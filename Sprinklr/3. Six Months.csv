@@ -1,3 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Maximum Sum of Two Non-Overlapping Subarrays,100.0,0.006162659970513589,https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays,"Array, Dynamic Programming, Sliding Window"
-MEDIUM,Gas Station,96.6,0.004888874934534167,https://leetcode.com/problems/gas-station,"Array, Greedy"
+MEDIUM,Maximum Sum of Two Non-Overlapping Subarrays,100.0,0.006176689728579031,https://leetcode.com/problems/maximum-sum-of-two-non-overlapping-subarrays,"Array, Dynamic Programming, Sliding Window"
+MEDIUM,Gas Station,92.0,0.0049136040953271275,https://leetcode.com/problems/gas-station,"Array, Greedy"

@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Create Binary Tree From Descriptions,100.0,0.008391552654893029,https://leetcode.com/problems/create-binary-tree-from-descriptions,"Array, Hash Table, Tree, Binary Tree"
-MEDIUM,Group Employees of the Same Salary,100.0,0.006518372864692147,https://leetcode.com/problems/group-employees-of-the-same-salary,Database
-MEDIUM,Unique Binary Search Trees,78.9,0.006436452691302881,https://leetcode.com/problems/unique-binary-search-trees,"Math, Dynamic Programming, Tree, Binary Search Tree, Binary Tree"
+MEDIUM,Create Binary Tree From Descriptions,100.0,0.008388933055789877,https://leetcode.com/problems/create-binary-tree-from-descriptions,"Array, Hash Table, Tree, Binary Tree"
+MEDIUM,Group Employees of the Same Salary,100.0,0.006520377450581632,https://leetcode.com/problems/group-employees-of-the-same-salary,Database
+MEDIUM,Unique Binary Search Trees,58.3,0.00645845555717949,https://leetcode.com/problems/unique-binary-search-trees,"Math, Dynamic Programming, Tree, Binary Search Tree, Binary Tree"

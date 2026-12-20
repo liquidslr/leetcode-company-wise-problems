@@ -1,2 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Escape the Spreading Fire,100.0,0.003983002832861191,https://leetcode.com/problems/escape-the-spreading-fire,"Array, Binary Search, Breadth-First Search, Matrix"
+MEDIUM,Course Schedule II,100.0,0.005667214129541381,https://leetcode.com/problems/course-schedule-ii,"Depth-First Search, Breadth-First Search, Graph Theory, Topological Sort"
+MEDIUM,First Unique Number,99.5,0.005816915442043599,https://leetcode.com/problems/first-unique-number,"Array, Hash Table, Design, Queue, Data Stream"
+HARD,Bus Routes,80.7,0.004772438219915753,https://leetcode.com/problems/bus-routes,"Array, Hash Table, Breadth-First Search"
+MEDIUM,Kth Largest Element in an Array,80.5,0.006955552630057542,https://leetcode.com/problems/kth-largest-element-in-an-array,"Array, Divide and Conquer, Sorting, Heap (Priority Queue), Quickselect"

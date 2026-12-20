@@ -1,7 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Find the Length of the Longest Common Prefix,100.0,0.006232793561692155,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,"Array, Hash Table, String, Trie"
-HARD,Word Ladder,78.3,0.004677984451108922,https://leetcode.com/problems/word-ladder,"Hash Table, String, Breadth-First Search, Bidirectional Search"
-MEDIUM,Spiral Matrix,69.3,0.005814592762393077,https://leetcode.com/problems/spiral-matrix,"Array, Matrix, Simulation"
-MEDIUM,String Compression,69.3,0.006096659272018342,https://leetcode.com/problems/string-compression,"Two Pointers, String"
-HARD,Word Abbreviation,69.3,0.006277388216009471,https://leetcode.com/problems/word-abbreviation,"Array, String, Greedy, Trie, Sorting"
-MEDIUM,Unique Word Abbreviation,69.3,0.002806153122743379,https://leetcode.com/problems/unique-word-abbreviation,"Array, Hash Table, String, Design"
+MEDIUM,Find the Length of the Longest Common Prefix,100.0,0.006234521672885973,https://leetcode.com/problems/find-the-length-of-the-longest-common-prefix,"Array, Hash Table, String, Trie"
+MEDIUM,Unique Word Abbreviation,62.0,0.002810295730572242,https://leetcode.com/problems/unique-word-abbreviation,"Array, Hash Table, String, Design"
+HARD,Word Abbreviation,59.8,0.006290196930992626,https://leetcode.com/problems/word-abbreviation,"Array, String, Greedy, Trie, Sorting"
+HARD,Word Ladder,55.1,0.0047050870102155005,https://leetcode.com/problems/word-ladder,"Hash Table, String, Breadth-First Search, Bidirectional Search"
+MEDIUM,Spiral Matrix,39.3,0.005847103612060701,https://leetcode.com/problems/spiral-matrix,"Array, Matrix, Simulation"

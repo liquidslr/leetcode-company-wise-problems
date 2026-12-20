@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Break a Palindrome,100.0,0.005163866550886599,https://leetcode.com/problems/break-a-palindrome,"String, Greedy"
-MEDIUM,Find Palindrome With Fixed Length,100.0,0.003832949081088202,https://leetcode.com/problems/find-palindrome-with-fixed-length,"Array, Math"
-HARD,Make Array Non-decreasing or Non-increasing,100.0,0.006475550283379466,https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing,"Array, Dynamic Programming, Greedy, Heap (Priority Queue)"
-MEDIUM,Time Based Key-Value Store,68.5,0.005025873265410447,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-HARD,Median of Two Sorted Arrays,68.5,0.004785841052623307,https://leetcode.com/problems/median-of-two-sorted-arrays,"Array, Binary Search, Divide and Conquer"
+MEDIUM,Break a Palindrome,100.0,0.005166160204811678,https://leetcode.com/problems/break-a-palindrome,"String, Greedy"
+MEDIUM,Find Palindrome With Fixed Length,100.0,0.0038323220749459652,https://leetcode.com/problems/find-palindrome-with-fixed-length,"Array, Math"
+HARD,Make Array Non-decreasing or Non-increasing,100.0,0.006481965499215892,https://leetcode.com/problems/make-array-non-decreasing-or-non-increasing,"Array, Dynamic Programming, Greedy, Heap (Priority Queue)"
+MEDIUM,Time Based Key-Value Store,47.9,0.005034683824876461,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+HARD,Median of Two Sorted Arrays,25.3,0.004798471919350228,https://leetcode.com/problems/median-of-two-sorted-arrays,"Array, Binary Search, Divide and Conquer"

@@ -1,5 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Remove All Adjacent Duplicates in String II,100.0,0.006203663148963834,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,"String, Stack"
-HARD,Parse Lisp Expression,96.0,0.005413676731793961,https://leetcode.com/problems/parse-lisp-expression,"Hash Table, String, Stack, Recursion"
-EASY,Find Pivot Index,67.8,0.006412519801727221,https://leetcode.com/problems/find-pivot-index,"Array, Prefix Sum"
-EASY,Valid Palindrome II,60.0,0.004491364841791695,https://leetcode.com/problems/valid-palindrome-ii,"Two Pointers, String, Greedy"
+HARD,Parse Lisp Expression,100.0,0.00542986031281569,https://leetcode.com/problems/parse-lisp-expression,"Hash Table, String, Stack, Recursion"
+MEDIUM,Remove All Adjacent Duplicates in String II,96.0,0.006222575010610859,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,"String, Stack"
+EASY,Find Pivot Index,59.4,0.006442582746218259,https://leetcode.com/problems/find-pivot-index,"Array, Prefix Sum"

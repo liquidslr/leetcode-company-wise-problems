@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Asteroid Collision,100.0,0.004932931077260659,https://leetcode.com/problems/asteroid-collision,"Array, Stack, Simulation"
-EASY,Count Square Sum Triples,100.0,0.007719023096439646,https://leetcode.com/problems/count-square-sum-triples,"Math, Enumeration"
-HARD,Minimum Window Substring,68.7,0.004869703505182118,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"
-MEDIUM,Maximal Square,68.7,0.0051051491886431825,https://leetcode.com/problems/maximal-square,"Array, Dynamic Programming, Matrix"
-EASY,Flood Fill,68.7,0.00690409435296944,https://leetcode.com/problems/flood-fill,"Array, Depth-First Search, Breadth-First Search, Matrix"
+EASY,Count Square Sum Triples,100.0,0.007716169485383895,https://leetcode.com/problems/count-square-sum-triples,"Math, Enumeration"
+MEDIUM,Asteroid Collision,84.0,0.004965874351850539,https://leetcode.com/problems/asteroid-collision,"Array, Stack, Simulation"
+EASY,Flood Fill,51.7,0.0069199221431981,https://leetcode.com/problems/flood-fill,"Array, Depth-First Search, Breadth-First Search, Matrix"
+MEDIUM,Maximal Square,37.7,0.005124084737492631,https://leetcode.com/problems/maximal-square,"Array, Dynamic Programming, Matrix"
+HARD,Minimum Window Substring,35.7,0.004896695519555832,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"

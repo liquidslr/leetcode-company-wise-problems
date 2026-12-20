@@ -1,2 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Valid Parentheses,100.0,0.0045341182507174175,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+EASY,Valid Parentheses,100.0,0.004556232819548659,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
+EASY,Majority Element,79.5,0.006657483763749695,https://leetcode.com/problems/majority-element,"Array, Hash Table, Divide and Conquer, Sorting, Counting, Boyer–Moore Majority Vote Algorithm"

@@ -1,4 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Number of Perfect Pairs,100.0,0.0034693733401141434,https://leetcode.com/problems/number-of-perfect-pairs,"Array, Math, Two Pointers, Sorting"
-MEDIUM,Maximal Square,93.0,0.005105154155919983,https://leetcode.com/problems/maximal-square,"Array, Dynamic Programming, Matrix"
-MEDIUM,Design Tic-Tac-Toe,93.0,0.0058769802589026246,https://leetcode.com/problems/design-tic-tac-toe,"Array, Hash Table, Design, Matrix, Simulation"
+MEDIUM,Design Tic-Tac-Toe,100.0,0.005876787559132184,https://leetcode.com/problems/design-tic-tac-toe,"Array, Hash Table, Design, Matrix, Simulation"
+MEDIUM,Number of Perfect Pairs,97.4,0.0035085254930321825,https://leetcode.com/problems/number-of-perfect-pairs,"Array, Math, Two Pointers, Sorting"
+MEDIUM,Design Hit Counter,84.1,0.006983103067413335,https://leetcode.com/problems/design-hit-counter,"Array, Binary Search, Design, Queue, Data Stream"
+EASY,Odd String Difference,82.1,0.00624619633313729,https://leetcode.com/problems/odd-string-difference,"Array, Hash Table, String"

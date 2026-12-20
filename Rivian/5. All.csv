@@ -1,9 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Number of Islands,100.0,0.006531447563585735,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-MEDIUM,LRU Cache,100.0,0.004825722526820416,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-EASY,Degree of an Array,92.3,0.005877490719144511,https://leetcode.com/problems/degree-of-an-array,"Array, Hash Table"
-MEDIUM,Flatten Deeply Nested Array,81.4,0.006628767451614837,https://leetcode.com/problems/flatten-deeply-nested-array,
-MEDIUM,String Compression,81.4,0.006096660388761685,https://leetcode.com/problems/string-compression,"Two Pointers, String"
-HARD,Merge k Sorted Lists,81.4,0.006078441000115255,https://leetcode.com/problems/merge-k-sorted-lists,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort"
-MEDIUM,Max Increase to Keep City Skyline,81.4,0.008647435869040394,https://leetcode.com/problems/max-increase-to-keep-city-skyline,"Array, Greedy, Matrix"
-MEDIUM,Basic Calculator II,81.4,0.004727707403219298,https://leetcode.com/problems/basic-calculator-ii,"Math, String, Stack"
+MEDIUM,LRU Cache,100.0,0.004854452733025736,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Number of Islands,91.9,0.00655523871507771,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
+MEDIUM,Basic Calculator II,85.6,0.00474030923422031,https://leetcode.com/problems/basic-calculator-ii,"Math, String, Stack"
+EASY,Degree of an Array,85.1,0.005893159644885027,https://leetcode.com/problems/degree-of-an-array,"Array, Hash Table"
+HARD,Merge k Sorted Lists,72.1,0.0061105363770918575,https://leetcode.com/problems/merge-k-sorted-lists,"Linked List, Divide and Conquer, Heap (Priority Queue), Merge Sort, Tournament Sort"

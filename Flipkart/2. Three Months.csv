@@ -1,6 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Contain Virus,100.0,0.005652886012415798,https://leetcode.com/problems/contain-virus,"Array, Depth-First Search, Breadth-First Search, Matrix, Simulation"
-MEDIUM,Container With Most Water,90.4,0.006103890321574941,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"
-MEDIUM,Loud and Rich,74.0,0.006426542848126944,https://leetcode.com/problems/loud-and-rich,"Array, Depth-First Search, Graph Theory, Topological Sort, Directed Acyclic Graph"
-MEDIUM,Minimum Number of Days to Make m Bouquets,74.0,0.005732343656972108,https://leetcode.com/problems/minimum-number-of-days-to-make-m-bouquets,"Array, Binary Search"
-EASY,Next Greater Element I,74.0,0.007697152368736589,https://leetcode.com/problems/next-greater-element-i,"Array, Hash Table, Stack, Monotonic Stack"
+MEDIUM,Container With Most Water,100.0,0.00612810059180642,https://leetcode.com/problems/container-with-most-water,"Array, Two Pointers, Greedy"

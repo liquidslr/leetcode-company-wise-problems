@@ -1,11 +1,9 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Maximum Area Rectangle With Point Constraints II,100.0,0.002433126182112942,https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-ii,"Array, Math, Binary Indexed Tree, Segment Tree, Geometry, Sorting"
-MEDIUM,Maximum Area Rectangle With Point Constraints I,100.0,0.005109275918006194,https://leetcode.com/problems/maximum-area-rectangle-with-point-constraints-i,"Array, Math, Binary Indexed Tree, Segment Tree, Geometry, Sorting, Enumeration"
-HARD,Special Binary String,94.9,0.007941563930156941,https://leetcode.com/problems/special-binary-string,"String, Divide and Conquer, Sorting"
-EASY,Two Sum,79.1,0.005803622308911278,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-MEDIUM,Count the Number of Good Subsequences,79.1,0.004749343257443082,https://leetcode.com/problems/count-the-number-of-good-subsequences,"Hash Table, Math, String, Combinatorics, Counting"
-MEDIUM,Minimum Length of Anagram Concatenation,72.5,0.003980434290884415,https://leetcode.com/problems/minimum-length-of-anagram-concatenation,"Hash Table, String, Counting"
-EASY,Valid Word,72.5,0.005087176789505611,https://leetcode.com/problems/valid-word,String
-MEDIUM,Maximize Greatness of an Array,72.5,0.006165164440152368,https://leetcode.com/problems/maximize-greatness-of-an-array,"Array, Two Pointers, Greedy, Sorting"
-MEDIUM,Make a Positive Array,63.3,0.0037215909090909088,https://leetcode.com/problems/make-a-positive-array,"Array, Greedy, Prefix Sum"
-EASY,Valid Palindrome,63.3,0.005452924144923419,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+HARD,Special Binary String,100.0,0.00793695606348059,https://leetcode.com/problems/special-binary-string,"String, Divide and Conquer, Sorting"
+MEDIUM,Maximize Greatness of an Array,80.7,0.006112869745718734,https://leetcode.com/problems/maximize-greatness-of-an-array,"Array, Two Pointers, Greedy, Sorting"
+EASY,Valid Word,73.4,0.005091003321633019,https://leetcode.com/problems/valid-word,String
+MEDIUM,Count the Number of Good Subsequences,72.0,0.00474429668072224,https://leetcode.com/problems/count-the-number-of-good-subsequences,"Hash Table, Math, String, Combinatorics, Counting"
+EASY,Valid Palindrome,67.3,0.0054845238125459965,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+MEDIUM,Make a Positive Array,64.5,0.0037218337218337216,https://leetcode.com/problems/make-a-positive-array,"Array, Greedy, Prefix Sum"
+EASY,Two Sum,60.2,0.005825071921092559,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Minimum Length of Anagram Concatenation,57.1,0.003990190906948294,https://leetcode.com/problems/minimum-length-of-anagram-concatenation,"Hash Table, String, Counting"

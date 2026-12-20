@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Minimum Window Substring,100.0,0.004869699230279153,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"
-MEDIUM,Time Based Key-Value Store,79.9,0.005025855048986389,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-MEDIUM,Validate Binary Search Tree,79.9,0.0036499052038709307,https://leetcode.com/problems/validate-binary-search-tree,"Tree, Depth-First Search, Binary Search Tree, Binary Tree"
+MEDIUM,Validate Binary Search Tree,100.0,0.003670873679871346,https://leetcode.com/problems/validate-binary-search-tree,"Tree, Depth-First Search, Binary Search Tree, Binary Tree"
+MEDIUM,Time Based Key-Value Store,84.0,0.005034699422825074,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+HARD,Minimum Window Substring,83.6,0.004896693067083062,https://leetcode.com/problems/minimum-window-substring,"Hash Table, String, Sliding Window"

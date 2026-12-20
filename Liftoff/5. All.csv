@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Diagonal Traverse,100.0,0.006754085216285016,https://leetcode.com/problems/diagonal-traverse,"Array, Matrix, Simulation"
-MEDIUM,Diagonal Traverse II,100.0,0.005835822613968542,https://leetcode.com/problems/diagonal-traverse-ii,"Array, Sorting, Heap (Priority Queue)"
-HARD,N-Queens II,100.0,0.007950453434751831,https://leetcode.com/problems/n-queens-ii,"Backtracking, Algorithm X"
-MEDIUM,Random Pick with Weight,94.9,0.0049317337410403105,https://leetcode.com/problems/random-pick-with-weight,"Array, Math, Binary Search, Prefix Sum, Randomized"
+MEDIUM,Random Pick with Weight,100.0,0.00493972203442805,https://leetcode.com/problems/random-pick-with-weight,"Array, Math, Binary Search, Prefix Sum, Randomized"
+MEDIUM,Diagonal Traverse II,99.0,0.005837049911979958,https://leetcode.com/problems/diagonal-traverse-ii,"Array, Sorting, Heap (Priority Queue)"
+MEDIUM,Diagonal Traverse,90.3,0.006762943418622145,https://leetcode.com/problems/diagonal-traverse,"Array, Matrix, Simulation"
+HARD,N-Queens II,89.0,0.007973913550720411,https://leetcode.com/problems/n-queens-ii,"Backtracking, Algorithm X"

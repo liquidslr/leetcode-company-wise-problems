@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Design Browser History,100.0,0.007860299203319926,https://leetcode.com/problems/design-browser-history,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream"
-MEDIUM,Daily Temperatures,72.5,0.006927663859642001,https://leetcode.com/problems/daily-temperatures,"Array, Stack, Monotonic Stack"
-MEDIUM,Detonate the Maximum Bombs,59.3,0.005051575938766226,https://leetcode.com/problems/detonate-the-maximum-bombs,"Array, Math, Depth-First Search, Breadth-First Search, Graph Theory, Geometry"
+MEDIUM,Design Browser History,100.0,0.007865592571447762,https://leetcode.com/problems/design-browser-history,"Array, Linked List, Stack, Design, Doubly-Linked List, Data Stream"
+MEDIUM,Daily Temperatures,71.0,0.0069408378509710255,https://leetcode.com/problems/daily-temperatures,"Array, Stack, Monotonic Stack"
+HARD,Word Break II,60.3,0.005665083872823114,https://leetcode.com/problems/word-break-ii,"Array, Hash Table, String, Dynamic Programming, Backtracking, Trie, Memoization"

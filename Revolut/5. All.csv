@@ -1,11 +1,11 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Longest Common Prefix,100.0,0.004853663857744087,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
-MEDIUM,Perfect Squares,93.4,0.005699503150130614,https://leetcode.com/problems/perfect-squares,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack"
-MEDIUM,Reverse Linked List II,89.2,0.00526381307704386,https://leetcode.com/problems/reverse-linked-list-ii,Linked List
-EASY,Binary Tree Paths,89.2,0.0069528567047916915,https://leetcode.com/problems/binary-tree-paths,"String, Backtracking, Tree, Depth-First Search, Binary Tree"
-MEDIUM,Longest Increasing Subsequence,84.0,0.006009845723392173,https://leetcode.com/problems/longest-increasing-subsequence,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence"
-MEDIUM,Find All Anagrams in a String,77.4,0.005470393475933573,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
-MEDIUM,Restaurant Growth,77.4,0.006024805259377934,https://leetcode.com/problems/restaurant-growth,Database
-MEDIUM,Subarray Product Less Than K,77.4,0.005490445799783963,https://leetcode.com/problems/subarray-product-less-than-k,"Array, Binary Search, Sliding Window, Prefix Sum"
-EASY,Missing Number,68.0,0.007285160475282766,https://leetcode.com/problems/missing-number,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting"
-MEDIUM,Simple Bank System,68.0,0.00694278740420452,https://leetcode.com/problems/simple-bank-system,"Array, Hash Table, Design, Simulation"
+MEDIUM,Longest Increasing Subsequence,100.0,0.006025469479977131,https://leetcode.com/problems/longest-increasing-subsequence,"Array, Binary Search, Dynamic Programming, Longest Increasing Subsequence"
+EASY,Longest Common Prefix,93.0,0.004876167350726979,https://leetcode.com/problems/longest-common-prefix,"Array, String, Trie"
+MEDIUM,Perfect Squares,92.7,0.005709508879801869,https://leetcode.com/problems/perfect-squares,"Math, Dynamic Programming, Breadth-First Search, Knapsack Problem, Complete Knapsack"
+EASY,Design HashSet,87.9,0.006851109588250098,https://leetcode.com/problems/design-hashset,"Array, Hash Table, Linked List, Design, Hash Function"
+MEDIUM,Subarray Product Less Than K,85.4,0.005503072853431832,https://leetcode.com/problems/subarray-product-less-than-k,"Array, Binary Search, Sliding Window, Prefix Sum"
+MEDIUM,Reverse Linked List II,83.9,0.005294482949024557,https://leetcode.com/problems/reverse-linked-list-ii,Linked List
+EASY,Binary Tree Paths,77.5,0.0069735883304367806,https://leetcode.com/problems/binary-tree-paths,"String, Backtracking, Tree, Depth-First Search, Binary Tree"
+MEDIUM,Find All Anagrams in a String,73.5,0.005491342237686061,https://leetcode.com/problems/find-all-anagrams-in-a-string,"Hash Table, String, Sliding Window"
+MEDIUM,Restaurant Growth,67.9,0.006068906830335301,https://leetcode.com/problems/restaurant-growth,Database
+EASY,Missing Number,63.4,0.007308107636390767,https://leetcode.com/problems/missing-number,"Array, Hash Table, Math, Binary Search, Bit Manipulation, Sorting"

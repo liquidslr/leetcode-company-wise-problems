@@ -1,4 +1,2 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,String to Integer (atoi),100.0,0.0021919352788850864,https://leetcode.com/problems/string-to-integer-atoi,String
-MEDIUM,Deep Merge of Two Objects,80.2,0.006277001270648031,https://leetcode.com/problems/deep-merge-of-two-objects,
-EASY,Design Parking System,80.2,0.008720594906726668,https://leetcode.com/problems/design-parking-system,"Design, Simulation, Counting"
+MEDIUM,String to Integer (atoi),100.0,0.002213994155059905,https://leetcode.com/problems/string-to-integer-atoi,String

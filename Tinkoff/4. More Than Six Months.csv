@@ -1,15 +1,12 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Find First and Last Position of Element in Sorted Array,100.0,0.00498056428515181,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,"Array, Binary Search"
-EASY,Two Sum,86.6,0.005803622339319185,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-MEDIUM,Search in Rotated Sorted Array,86.6,0.004579984561801653,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
-MEDIUM,Decode String,86.6,0.006337500536424176,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
-EASY,Find the Longest Balanced Substring of a Binary String,86.6,0.0046159664519860736,https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string,String
-EASY,Is Subsequence,86.6,0.004950178440973117,https://leetcode.com/problems/is-subsequence,"Two Pointers, String, Dynamic Programming"
-MEDIUM,Longest Substring Without Repeating Characters,75.9,0.0040019113351663985,https://leetcode.com/problems/longest-substring-without-repeating-characters,"Hash Table, String, Sliding Window"
-MEDIUM,Longest Palindromic Substring,75.9,0.003886676021209702,https://leetcode.com/problems/longest-palindromic-substring,"Two Pointers, String, Dynamic Programming, Manacher"
-MEDIUM,Simplify Path,75.9,0.005168688605143443,https://leetcode.com/problems/simplify-path,"String, Stack"
-MEDIUM,Min Stack,75.9,0.005879070763921007,https://leetcode.com/problems/min-stack,"Stack, Design"
-MEDIUM,Event Emitter,75.9,0.0075305543592865945,https://leetcode.com/problems/event-emitter,
-MEDIUM,Number of Islands,75.9,0.006531444598966342,https://leetcode.com/problems/number-of-islands,"Array, Depth-First Search, Breadth-First Search, Union-Find, Matrix"
-MEDIUM,Remove Nth Node From End of List,75.9,0.005289997204219672,https://leetcode.com/problems/remove-nth-node-from-end-of-list,"Linked List, Two Pointers"
-EASY,Roman to Integer,75.9,0.00673104403707293,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
+MEDIUM,Find First and Last Position of Element in Sorted Array,100.0,0.004998384271920815,https://leetcode.com/problems/find-first-and-last-position-of-element-in-sorted-array,"Array, Binary Search"
+EASY,Find the Longest Balanced Substring of a Binary String,93.7,0.00454192127480405,https://leetcode.com/problems/find-the-longest-balanced-substring-of-a-binary-string,String
+MEDIUM,Search in Rotated Sorted Array,93.4,0.00459586632739391,https://leetcode.com/problems/search-in-rotated-sorted-array,"Array, Binary Search"
+EASY,Is Subsequence,93.0,0.004961856659815591,https://leetcode.com/problems/is-subsequence,"Two Pointers, String, Dynamic Programming"
+MEDIUM,Decode String,91.4,0.006358707495863039,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+EASY,Minimum Difference Between Highest and Lowest of K Scores,88.9,0.006650742856591662,https://leetcode.com/problems/minimum-difference-between-highest-and-lowest-of-k-scores,"Array, Sliding Window, Sorting"
+MEDIUM,Remove Nth Node From End of List,84.5,0.005320083979383906,https://leetcode.com/problems/remove-nth-node-from-end-of-list,"Linked List, Two Pointers"
+MEDIUM,Simplify Path,84.0,0.005198100696506093,https://leetcode.com/problems/simplify-path,"String, Stack"
+EASY,Roman to Integer,69.5,0.00674509323443226,https://leetcode.com/problems/roman-to-integer,"Hash Table, Math, String"
+MEDIUM,Event Emitter,60.1,0.007543818512222288,https://leetcode.com/problems/event-emitter,
+EASY,Two Sum,49.7,0.005825073044434503,https://leetcode.com/problems/two-sum,"Array, Hash Table"

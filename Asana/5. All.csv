@@ -1,6 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,K Closest Points to Origin,100.0,0.006948458073490756,https://leetcode.com/problems/k-closest-points-to-origin,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree"
-MEDIUM,Product of Array Except Self,95.1,0.006937972326505409,https://leetcode.com/problems/product-of-array-except-self,"Array, Prefix Sum"
-EASY,Maximum Repeating Substring,88.7,0.004256045705464394,https://leetcode.com/problems/maximum-repeating-substring,"String, Dynamic Programming, String Matching"
-MEDIUM,Minimum Cost Path with Edge Reversals,88.7,0.006151036429841454,https://leetcode.com/problems/minimum-cost-path-with-edge-reversals,"Graph Theory, Heap (Priority Queue), Shortest Path"
-MEDIUM,Validate Binary Search Tree,60.8,0.0036499007467643697,https://leetcode.com/problems/validate-binary-search-tree,"Tree, Depth-First Search, Binary Search Tree, Binary Tree"
+EASY,Maximum Repeating Substring,100.0,0.004273450092053707,https://leetcode.com/problems/maximum-repeating-substring,"String, Dynamic Programming, String Matching"
+MEDIUM,Minimum Cost Path with Edge Reversals,100.0,0.006155799309364208,https://leetcode.com/problems/minimum-cost-path-with-edge-reversals,"Graph Theory, Heap (Priority Queue), Shortest Path"
+MEDIUM,K Closest Points to Origin,93.1,0.006960258363075163,https://leetcode.com/problems/k-closest-points-to-origin,"Array, Math, Divide and Conquer, Geometry, Sorting, Heap (Priority Queue), Quickselect, K-D Tree"
+MEDIUM,Product of Array Except Self,86.1,0.006951378301153437,https://leetcode.com/problems/product-of-array-except-self,"Array, Prefix Sum"
+MEDIUM,Validate Binary Search Tree,60.8,0.003670871033442376,https://leetcode.com/problems/validate-binary-search-tree,"Tree, Depth-First Search, Binary Search Tree, Binary Tree"

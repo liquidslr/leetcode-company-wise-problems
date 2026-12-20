@@ -1,3 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Count Elements With Maximum Frequency,100.0,0.007970344236573413,https://leetcode.com/problems/count-elements-with-maximum-frequency,"Array, Hash Table, Counting"
-MEDIUM,Longest Repeating Character Replacement,100.0,0.006087657644409632,https://leetcode.com/problems/longest-repeating-character-replacement,"Hash Table, String, Sliding Window"
+MEDIUM,Longest Repeating Character Replacement,100.0,0.006111121916873003,https://leetcode.com/problems/longest-repeating-character-replacement,"Hash Table, String, Sliding Window"
+EASY,Count Elements With Maximum Frequency,94.8,0.00796960389466696,https://leetcode.com/problems/count-elements-with-maximum-frequency,"Array, Hash Table, Counting"

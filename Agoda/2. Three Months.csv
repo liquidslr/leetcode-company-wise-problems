@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-HARD,Number of Atoms,100.0,0.006527622735185517,https://leetcode.com/problems/number-of-atoms,"Hash Table, String, Stack, Sorting"
-MEDIUM,Sort Colors,78.7,0.007029494532196022,https://leetcode.com/problems/sort-colors,"Array, Two Pointers, Sorting, Quicksort, Bubble Sort"
-EASY,Degree of an Array,78.7,0.005877477814254155,https://leetcode.com/problems/degree-of-an-array,"Array, Hash Table"
+EASY,Degree of an Array,100.0,0.0058931747018306805,https://leetcode.com/problems/degree-of-an-array,"Array, Hash Table"
+HARD,Number of Atoms,93.1,0.00653114928937423,https://leetcode.com/problems/number-of-atoms,"Hash Table, String, Stack, Sorting"
+MEDIUM,Remove All Adjacent Duplicates in String II,90.5,0.006222569871921316,https://leetcode.com/problems/remove-all-adjacent-duplicates-in-string-ii,"String, Stack"

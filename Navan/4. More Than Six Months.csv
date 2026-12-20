@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Paint House,100.0,0.006460408465897243,https://leetcode.com/problems/paint-house,"Array, Dynamic Programming"
-HARD,Word Ladder,90.0,0.0046779796878717505,https://leetcode.com/problems/word-ladder,"Hash Table, String, Breadth-First Search, Bidirectional Search"
-MEDIUM,LRU Cache,90.0,0.004825717857259682,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+HARD,Word Ladder,100.0,0.004705086544479825,https://leetcode.com/problems/word-ladder,"Hash Table, String, Breadth-First Search, Bidirectional Search"
+MEDIUM,Paint House,91.9,0.006464855824357359,https://leetcode.com/problems/paint-house,"Array, Dynamic Programming"
+MEDIUM,LRU Cache,89.8,0.004854450659448837,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"

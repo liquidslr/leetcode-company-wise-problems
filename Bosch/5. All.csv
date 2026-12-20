@@ -1,2 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Palindrome Number,100.0,0.006104361601095779,https://leetcode.com/problems/palindrome-number,Math
+MEDIUM,Reverse Integer,100.0,0.003281099940970203,https://leetcode.com/problems/reverse-integer,Math
+EASY,Palindrome Number,73.9,0.006115946022212993,https://leetcode.com/problems/palindrome-number,Math

@@ -1,4 +1,4 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,LRU Cache,100.0,0.004825717857259682,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-EASY,Rotate String,89.5,0.006654064163576702,https://leetcode.com/problems/rotate-string,"String, String Matching"
-MEDIUM,Rank Teams by Votes,89.5,0.006010136237329703,https://leetcode.com/problems/rank-teams-by-votes,"Array, Hash Table, String, Sorting, Counting"
+MEDIUM,LRU Cache,100.0,0.004854450659448837,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Rank Teams by Votes,88.2,0.006014775098796678,https://leetcode.com/problems/rank-teams-by-votes,"Array, Hash Table, String, Sorting, Counting"
+EASY,Rotate String,85.9,0.0066619363482822705,https://leetcode.com/problems/rotate-string,"String, String Matching"

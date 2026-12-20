@@ -1,8 +1,6 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Time Based Key-Value Store,100.0,0.005025842818764849,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
-MEDIUM,Decode String,95.7,0.00633748562611614,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
-EASY,Total Distance Traveled,83.8,0.004214698806891357,https://leetcode.com/problems/total-distance-traveled,"Math, Simulation"
-MEDIUM,Camelcase Matching,74.4,0.006615469267330114,https://leetcode.com/problems/camelcase-matching,"Array, Two Pointers, String, Trie, String Matching"
-HARD,Reconstruct Itinerary,74.4,0.004514236792727408,https://leetcode.com/problems/reconstruct-itinerary,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph"
-MEDIUM,Meeting Rooms II,74.4,0.005284522651395987,https://leetcode.com/problems/meeting-rooms-ii,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum"
-MEDIUM,Word Break,74.4,0.005002405518447018,https://leetcode.com/problems/word-break,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search"
+MEDIUM,Time Based Key-Value Store,100.0,0.005034708806985657,https://leetcode.com/problems/time-based-key-value-store,"Hash Table, String, Binary Search, Design"
+MEDIUM,Decode String,93.1,0.00635869958277714,https://leetcode.com/problems/decode-string,"String, Stack, Recursion"
+HARD,Reconstruct Itinerary,69.7,0.004536496602027291,https://leetcode.com/problems/reconstruct-itinerary,"Array, String, Depth-First Search, Graph Theory, Sorting, Heap (Priority Queue), Eulerian Circuit, Eulerian Path, Semi-Eulerian Graph"
+MEDIUM,Meeting Rooms II,68.2,0.0052908984983659904,https://leetcode.com/problems/meeting-rooms-ii,"Array, Two Pointers, Greedy, Sorting, Heap (Priority Queue), Prefix Sum"
+MEDIUM,Word Break,62.6,0.0050209081593069185,https://leetcode.com/problems/word-break,"Array, Hash Table, String, Dynamic Programming, Trie, Memoization, Brute-Force Search"

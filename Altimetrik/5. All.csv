@@ -1,6 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-EASY,Maximum Number of Pairs in Array,100.0,0.007636367889221557,https://leetcode.com/problems/maximum-number-of-pairs-in-array,"Array, Hash Table, Counting"
-EASY,Two Sum,89.4,0.0058036186104118035,https://leetcode.com/problems/two-sum,"Array, Hash Table"
-MEDIUM,Swap Nodes in Pairs,68.6,0.007042727090202758,https://leetcode.com/problems/swap-nodes-in-pairs,"Linked List, Recursion"
-EASY,Valid Parentheses,68.6,0.004534109611050791,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"
-EASY,Valid Palindrome,68.6,0.005452913723308535,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+EASY,Maximum Number of Pairs in Array,100.0,0.007641463039803288,https://leetcode.com/problems/maximum-number-of-pairs-in-array,"Array, Hash Table, Counting"
+MEDIUM,Daily Temperatures,67.2,0.006940842636543729,https://leetcode.com/problems/daily-temperatures,"Array, Stack, Monotonic Stack"
+EASY,Valid Palindrome,64.5,0.005484505719532129,https://leetcode.com/problems/valid-palindrome,"Two Pointers, String"
+EASY,Two Sum,64.2,0.005825062916284933,https://leetcode.com/problems/two-sum,"Array, Hash Table"
+MEDIUM,Swap Nodes in Pairs,31.5,0.007064525783892987,https://leetcode.com/problems/swap-nodes-in-pairs,"Linked List, Recursion"
+EASY,Valid Parentheses,5.0,0.004556222381982231,https://leetcode.com/problems/valid-parentheses,"String, Stack, Bracket Sequences"

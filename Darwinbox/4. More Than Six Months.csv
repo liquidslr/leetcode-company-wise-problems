@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Merge Intervals,100.0,0.0053025827543450674,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
-MEDIUM,Pancake Sorting,100.0,0.00720309154904024,https://leetcode.com/problems/pancake-sorting,"Array, Two Pointers, Greedy, Sorting"
-HARD,Dungeon Game,100.0,0.004253097027961885,https://leetcode.com/problems/dungeon-game,"Array, Dynamic Programming, Matrix"
-HARD,Scramble String,94.5,0.004590994505363811,https://leetcode.com/problems/scramble-string,"String, Dynamic Programming"
+HARD,Dungeon Game,100.0,0.004290631081950897,https://leetcode.com/problems/dungeon-game,"Array, Dynamic Programming, Matrix"
+MEDIUM,Merge Intervals,91.3,0.005328378392556885,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+MEDIUM,Pancake Sorting,90.6,0.007206196229889455,https://leetcode.com/problems/pancake-sorting,"Array, Two Pointers, Greedy, Sorting"
+HARD,Scramble String,70.3,0.00463225578455434,https://leetcode.com/problems/scramble-string,"String, Dynamic Programming"

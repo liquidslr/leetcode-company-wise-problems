@@ -1,5 +1,5 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Walking Robot Simulation,100.0,0.006462284958094398,https://leetcode.com/problems/walking-robot-simulation,"Array, Hash Table, Simulation"
-MEDIUM,LRU Cache,83.3,0.004825722526820416,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
-MEDIUM,Paint House,69.9,0.006460408465897243,https://leetcode.com/problems/paint-house,"Array, Dynamic Programming"
-MEDIUM,Encode and Decode TinyURL,64.3,0.008631419086913865,https://leetcode.com/problems/encode-and-decode-tinyurl,"Hash Table, String, Design, Hash Function"
+MEDIUM,Walking Robot Simulation,100.0,0.00645249723665438,https://leetcode.com/problems/walking-robot-simulation,"Array, Hash Table, Simulation"
+MEDIUM,LRU Cache,83.9,0.004854452733025736,https://leetcode.com/problems/lru-cache,"Hash Table, Linked List, Design, Doubly-Linked List"
+MEDIUM,Paint House,76.1,0.006464864892596412,https://leetcode.com/problems/paint-house,"Array, Dynamic Programming"
+MEDIUM,Encode and Decode TinyURL,60.5,0.008617551895396987,https://leetcode.com/problems/encode-and-decode-tinyurl,"Hash Table, String, Design, Hash Function"

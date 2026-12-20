@@ -1,2 +1,3 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Merge Intervals,100.0,0.005302562448151903,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"
+MEDIUM,Remove Interval,100.0,0.006749611914605843,https://leetcode.com/problems/remove-interval,Array
+MEDIUM,Merge Intervals,93.7,0.00532839745324809,https://leetcode.com/problems/merge-intervals,"Array, Sorting, Quicksort"

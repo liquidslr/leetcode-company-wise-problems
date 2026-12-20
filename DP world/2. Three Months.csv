@@ -1,1 +1,3 @@
-Difficulty,Title,Frequency,Acceptance Rate,Link
+Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
+EASY,Merge Sorted Array,100.0,0.005613529704362119,https://leetcode.com/problems/merge-sorted-array,"Array, Two Pointers, Sorting"
+MEDIUM,Min Stack,100.0,0.005897778827995445,https://leetcode.com/problems/min-stack,"Stack, Design"

@@ -1,6 +1,7 @@
 Difficulty,Title,Frequency,Acceptance Rate,Link,Topics
-MEDIUM,Combination Sum II,100.0,0.006034421411361775,https://leetcode.com/problems/combination-sum-ii,"Array, Backtracking"
-MEDIUM,Rotate Image,88.3,0.008083480893284678,https://leetcode.com/problems/rotate-image,"Array, Math, Matrix"
-MEDIUM,String Compression,88.3,0.0060966615055073016,https://leetcode.com/problems/string-compression,"Two Pointers, String"
-MEDIUM,Rotting Oranges,88.3,0.005959392613657539,https://leetcode.com/problems/rotting-oranges,"Array, Breadth-First Search, Matrix"
-EASY,Climbing Stairs,88.3,0.005440646073571626,https://leetcode.com/problems/climbing-stairs,"Math, Dynamic Programming, Memoization"
+MEDIUM,Combination Sum II,100.0,0.006057934425600237,https://leetcode.com/problems/combination-sum-ii,"Array, Backtracking"
+EASY,Climbing Stairs,87.8,0.005453437802285049,https://leetcode.com/problems/climbing-stairs,"Math, Dynamic Programming, Memoization"
+HARD,Trapping Rain Water,84.9,0.006865048328808342,https://leetcode.com/problems/trapping-rain-water,"Array, Two Pointers, Dynamic Programming, Stack, Monotonic Stack"
+MEDIUM,Rotting Oranges,81.3,0.005980809841862293,https://leetcode.com/problems/rotting-oranges,"Array, Breadth-First Search, Matrix"
+MEDIUM,String Compression,81.1,0.00611932392618392,https://leetcode.com/problems/string-compression,"Two Pointers, String"
+MEDIUM,Rotate Image,66.5,0.008099371738379598,https://leetcode.com/problems/rotate-image,"Array, Math, Matrix"
