@@ -12,8 +12,13 @@ from __future__ import annotations
 # ---------------------------------------------------------------------------
 def first_missing_positive_attempt_a(nums: list[int]) -> int:
     """Solve First Missing Positive (Attempt A)."""
-    # TODO: implement
-    raise NotImplementedError
+    nums.sort()
+    missing = 1
+    for num in nums:
+        if num>0 and missing == num:
+            missing+=1
+    return missing
+
 
 
 # ---------------------------------------------------------------------------
